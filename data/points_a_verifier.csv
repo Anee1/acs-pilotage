@@ -1,0 +1,145 @@
+id,famille,type,priorite,assureur,num_police,num_quittance,num_avis,num_cheque,num_recu,num_bordereau,detail,montant,date,anciennete_j,action,statut
+AN-001,Reversements,Chèque encaissé jamais remis à l'assureur,Élevée,Assureur E,,Q000411,,3640580,,,,10068020,2025-04-15,614,Remettre le chèque ou retrouver les fonds,À traiter
+AN-002,Reversements,Chèque encaissé jamais remis à l'assureur,Élevée,Assureur B,,Q000120,,6457607,,,,9323770,2026-07-08,165,Remettre le chèque ou retrouver les fonds,À traiter
+AN-003,Affaires,Police absente du système d'ACS,Élevée,Assureur A,ASAN-00168,,,,,,,8453664,2025-03-11,649,Enregistrer la police et réclamer les commissions,À traiter
+AN-004,Reversements,Chèque encaissé jamais remis à l'assureur,Élevée,Assureur A,,Q000642,,8857044,,,,5178070,2025-08-24,483,Remettre le chèque ou retrouver les fonds,À traiter
+AN-005,Reversements,Chèque encaissé jamais remis à l'assureur,Élevée,Assureur B,,Q000882,,9145989,,,,4441840,2026-10-27,54,Remettre le chèque ou retrouver les fonds,À traiter
+AN-006,Affaires,Police codée sous un autre intermédiaire,Élevée,Assureur E,EINC-00157,,,,,,,4066755,2025-01-02,717,Faire corriger le code intermédiaire et réclamer l'arriéré,À traiter
+AN-007,Reversements,Chèque encaissé jamais remis à l'assureur,Élevée,Assureur B,,Q000843,,4114480,,,,3816320,2026-06-05,198,Remettre le chèque ou retrouver les fonds,À traiter
+AN-008,Commissions,Commission annoncée mais absente des relevés d'ACS,Élevée,Assureur D,,,AV-D-2026-08,,,,,3256144,2026-09-23,88,Vérifier le compte crédité avec l'assureur,À traiter
+AN-009,Commissions,Commission non payée par l'assureur,Élevée,Assureur F,FSAN-00123,Q000553,,,,,,2562098,2025-07-15,523,Réclamer la commission,À traiter
+AN-010,Affaires,Police codée sous un autre intermédiaire,Élevée,Assureur D,DMRP-00143,,,,,,,1953600,2025-06-28,540,Faire corriger le code intermédiaire et réclamer l'arriéré,À traiter
+AN-011,Commissions,Commission non payée par l'assureur,Élevée,Assureur D,DSAN-00048,Q000235,,,,,,1934020,2026-08-14,128,Réclamer la commission,À traiter
+AN-012,Commissions,Commission non payée par l'assureur,Élevée,Assureur A,AMRP-00020,Q000094,,,,,,1739100,2025-08-14,493,Réclamer la commission,À traiter
+AN-013,Encaissements,Espèces encaissées non déposées en banque,Élevée,Assureur B,,Q001002,,,R000013,,"Reçu R000013, Producteur 3",1377860,2025-01-24,695,Retrouver les fonds auprès de l'agent,À traiter
+AN-014,Affaires,Police absente du système d'ACS,Élevée,Assureur E,EAUT-00041,,,,,,,1304916,2025-05-10,589,Enregistrer la police et réclamer les commissions,À traiter
+AN-015,Commissions,Commission non payée par l'assureur,Élevée,Assureur A,ASAN-00151,Q000704,,,,,,1198440,2026-07-15,158,Réclamer la commission,À traiter
+AN-016,Commissions,Taux appliqué inférieur à la convention,Élevée,Assureur C,,,,,,,Automobile : 10 % appliqués au lieu de 12 % sur 45 quittances,1173072,2026-01-03,351,Réclamer l'écart et faire corriger le paramétrage,À traiter
+AN-017,Commissions,Commission non payée par l'assureur,Élevée,Assureur B,BAUT-00090,Q000420,,,,,,1171918,2025-10-15,431,Réclamer la commission,À traiter
+AN-018,Reversements,Chèque encaissé jamais remis à l'assureur,Élevée,Assureur A,,Q000848,,4537846,,,,1147100,2026-05-03,231,Remettre le chèque ou retrouver les fonds,À traiter
+AN-019,Encaissements,Espèces encaissées non déposées en banque,Élevée,Assureur B,,Q001356,,,R000167,,"Reçu R000167, Producteur 1",955350,2025-07-09,529,Retrouver les fonds auprès de l'agent,À traiter
+AN-020,Commissions,Commission non payée par l'assureur,Élevée,Assureur F,FSAN-00068,Q000327,,,,,,902088,2025-11-14,401,Réclamer la commission,À traiter
+AN-021,Commissions,Commission non payée par l'assureur,Élevée,Assureur A,ASAN-00029,Q000144,,,,,,897408,2026-01-14,340,Réclamer la commission,À traiter
+AN-022,Commissions,Commission non payée par l'assureur,Élevée,Assureur B,BSAN-00130,Q000587,,,,,,861550,2025-09-14,462,Réclamer la commission,À traiter
+AN-023,Affaires,Avenant non transmis à ACS,Élevée,Assureur F,FSAN-00170,Q000813,,,,,,811910,2026-08-12,130,Enregistrer l'avenant,À traiter
+AN-024,Commissions,Commission non payée par l'assureur,Élevée,Assureur D,DAUT-00013,Q000062,,,,,,750530,2026-04-14,250,Réclamer la commission,À traiter
+AN-025,Commissions,Commission non payée par l'assureur,Élevée,Assureur A,AAUT-00161,Q000758,,,,,,740194,2026-07-15,158,Réclamer la commission,À traiter
+AN-026,Commissions,Commission non payée par l'assureur,Élevée,Assureur A,AINC-00011,Q000049,,,,,,715416,2026-01-14,340,Réclamer la commission,À traiter
+AN-027,Commissions,Commission non payée par l'assureur,Élevée,Assureur B,BVIE-00018,Q000083,,,,,,611370,2026-03-17,278,Réclamer la commission,À traiter
+AN-028,Commissions,Commission non payée par l'assureur,Élevée,Assureur B,BVIE-00018,Q000085,,,,,,611370,2026-08-14,128,Réclamer la commission,À traiter
+AN-029,Commissions,Commission non payée par l'assureur,Élevée,Assureur F,FINC-00085,Q000400,,,,,,539220,2026-07-15,158,Réclamer la commission,À traiter
+AN-030,Encaissements,Paiement mobile money absent des relevés,Élevée,Assureur E,,Q001394,,,R000421,,"Reçu R000421, Producteur 3",528260,2025-12-29,356,Retrouver les fonds auprès de l'agent,À traiter
+AN-031,Affaires,Avenant non transmis à ACS,Élevée,Assureur D,DAUT-00013,Q000066,,,,,,520993,2026-12-15,5,Enregistrer l'avenant,À traiter
+AN-032,Commissions,Commission non payée par l'assureur,Élevée,Assureur A,AAUT-00010,Q000042,,,,,,512954,2026-04-14,250,Réclamer la commission,À traiter
+AN-033,Encaissements,Paiement mobile money absent des relevés,Élevée,Assureur B,,Q001263,,,R000275,,"Reçu R000275, Caisse 2",485900,2025-09-27,449,Retrouver les fonds auprès de l'agent,À traiter
+AN-034,Encaissements,Espèces encaissées non déposées en banque,Élevée,Assureur B,,Q001264,,,R000816,,"Reçu R000816, Caisse 2",485900,2026-09-26,85,Retrouver les fonds auprès de l'agent,À traiter
+AN-035,Commissions,Commission non payée par l'assureur,Élevée,Assureur D,DMRP-00008,Q000035,,,,,,453600,2025-12-15,370,Réclamer la commission,À traiter
+AN-036,Reversements,Chèque encaissé jamais remis à l'assureur,Élevée,Assureur F,,Q001694,,6894037,,,,417200,2026-07-11,162,Remettre le chèque ou retrouver les fonds,À traiter
+AN-037,Commissions,Commission non payée par l'assureur,Élevée,Assureur A,AVIE-00057,Q000271,,,,,,406360,2026-09-14,97,Réclamer la commission,À traiter
+AN-038,Encaissements,Espèces encaissées non déposées en banque,Élevée,Assureur B,,Q001092,,,R000597,,"Reçu R000597, Caisse 2",396590,2026-04-25,239,Retrouver les fonds auprès de l'agent,À traiter
+AN-039,Commissions,Commission non payée par l'assureur,Élevée,Assureur F,FMRP-00091,Q000427,,,,,,381600,2026-06-14,189,Réclamer la commission,À traiter
+AN-040,Commissions,Commission non payée par l'assureur,Élevée,Assureur C,CAUT-00174,Q000822,,,,,,379296,2025-05-15,584,Réclamer la commission,À traiter
+AN-041,Encaissements,Paiement mobile money absent des relevés,Élevée,Assureur B,,Q001553,,,R000089,,"Reçu R000089, Producteur 1",322160,2025-04-25,604,Retrouver les fonds auprès de l'agent,À traiter
+AN-042,Commissions,Commission non payée par l'assureur,Élevée,Assureur D,DMRP-00014,Q000067,,,,,,294368,2026-03-17,278,Réclamer la commission,À traiter
+AN-043,Commissions,Commission non payée par l'assureur,Élevée,Assureur B,BINC-00179,Q000854,,,,,,204204,2026-03-17,278,Réclamer la commission,À traiter
+AN-044,Commissions,Commission non payée par l'assureur,Élevée,Assureur A,AMRP-00156,Q000730,,,,,,204030,2026-01-14,340,Réclamer la commission,À traiter
+AN-045,Affaires,Police absente du système d'ACS,Élevée,Assureur C,CVIE-00511,,,,,,,169920,2025-11-11,404,Enregistrer la police et réclamer les commissions,À traiter
+AN-046,Commissions,Commission non payée par l'assureur,Élevée,Assureur B,BVIE-00405,Q001432,,,,,,152820,2026-06-14,189,Réclamer la commission,À traiter
+AN-047,Commissions,Commission non payée par l'assureur,Élevée,Assureur A,AVIE-00208,Q000945,,,,,,145920,2026-11-14,36,Réclamer la commission,À traiter
+AN-048,Commissions,Commission non payée par l'assureur,Élevée,Assureur B,BMRP-00105,Q000482,,,,,,125625,2026-03-17,278,Réclamer la commission,À traiter
+AN-049,Commissions,Commission non payée par l'assureur,Élevée,Assureur A,ASAN-00490,Q001645,,,,,,103230,2025-05-15,584,Réclamer la commission,À traiter
+AN-050,Affaires,Police absente du système d'ACS,Élevée,Assureur F,FAUT-00285,,,,,,,93840,2025-12-24,361,Enregistrer la police et réclamer les commissions,À traiter
+AN-051,Encaissements,Espèces encaissées non déposées en banque,Élevée,Assureur D,,Q001728,,,R000682,,"Reçu R000682, Caisse 1",50800,2026-06-22,181,Retrouver les fonds auprès de l'agent,À traiter
+AN-052,Commissions,Commission non payée par l'assureur,Élevée,Assureur B,BAUT-00316,Q001199,,,,,,47850,2026-06-14,189,Réclamer la commission,À traiter
+AN-053,Affaires,Police absente du système d'ACS,Élevée,Assureur C,CHAB-00310,,,,,,,47400,2025-08-26,481,Enregistrer la police et réclamer les commissions,À traiter
+AN-054,Commissions,Commission non payée par l'assureur,Élevée,Assureur E,EAUT-00264,Q001076,,,,,,46380,2025-08-14,493,Réclamer la commission,À traiter
+AN-055,Affaires,Police codée sous un autre intermédiaire,Élevée,Assureur B,BAUT-00396,,,,,,,41415,2025-07-21,517,Faire corriger le code intermédiaire et réclamer l'arriéré,À traiter
+AN-056,Commissions,Commission non payée par l'assureur,Élevée,Assureur E,EAUT-00449,Q001527,,,,,,39000,2026-08-14,128,Réclamer la commission,À traiter
+AN-057,Affaires,Police absente du système d'ACS,Élevée,Assureur C,CHAB-00451,,,,,,,30825,2025-08-22,485,Enregistrer la police et réclamer les commissions,À traiter
+AN-058,Commissions,Commission non payée par l'assureur,Élevée,Assureur B,BHAB-00348,Q001290,,,,,,30675,2025-04-14,615,Réclamer la commission,À traiter
+AN-059,Commissions,Commission non payée par l'assureur,Élevée,Assureur C,CAUT-00414,Q001454,,,,,,29400,2026-02-14,309,Réclamer la commission,À traiter
+AN-060,Reversements,Chèque encaissé jamais remis à l'assureur,Élevée,Assureur B,,Q001308,,9610667,,,,26330,2026-11-18,32,Remettre le chèque ou retrouver les fonds,À traiter
+AN-061,Commissions,Commission non payée par l'assureur,Élevée,Assureur B,BAUT-00300,Q001160,,,,,,20460,2025-10-15,431,Réclamer la commission,À traiter
+AN-062,Commissions,Commission non payée par l'assureur,Élevée,Assureur B,BAUT-00475,Q001605,,,,,,19690,2025-10-15,431,Réclamer la commission,À traiter
+AN-063,Commissions,Commission non payée par l'assureur,Élevée,Assureur B,BHAB-00222,Q000981,,,,,,15600,2026-06-14,189,Réclamer la commission,À traiter
+AN-064,Commissions,Commission non payée par l'assureur,Élevée,Assureur B,BSAN-00257,Q001059,,,,,,14700,2026-01-14,340,Réclamer la commission,À traiter
+AN-065,Affaires,Avenant non transmis à ACS,Élevée,Assureur D,DAUT-00242,Q001024,,,,,,14674,2025-11-06,409,Enregistrer l'avenant,À traiter
+AN-066,Commissions,Commission non payée par l'assureur,Élevée,Assureur D,DHAB-00371,Q001354,,,,,,14280,2025-10-15,431,Réclamer la commission,À traiter
+AN-067,Commissions,Commission non payée par l'assureur,Élevée,Assureur C,CAUT-00460,Q001561,,,,,,13680,2025-06-14,554,Réclamer la commission,À traiter
+AN-068,Commissions,Commission non payée par l'assureur,Élevée,Assureur A,AHAB-00229,Q000995,,,,,,10080,2025-12-15,370,Réclamer la commission,À traiter
+AN-069,Commissions,Commission non payée par l'assureur,Élevée,Assureur A,AHAB-00237,Q001009,,,,,,5040,2025-05-15,584,Réclamer la commission,À traiter
+AN-070,Affaires,Avenant non transmis à ACS,Élevée,Assureur B,BHAB-00366,Q001343,,,,,,4500,2026-10-13,68,Enregistrer l'avenant,À traiter
+AN-071,Affaires,Avenant non transmis à ACS,Élevée,Assureur D,DAUT-00470,Q001592,,,,,,2992,2026-01-10,344,Enregistrer l'avenant,À traiter
+AN-072,Reversements,Reversement au-delà de 30 jours,Moyenne,Assureur B,,,,,,BR-B-20250725,"1 quittance(s), jusqu'à 33 jours",9889750,2025-06-22,546,Rappeler la règle des 30 jours (article 542),À traiter
+AN-073,Reversements,Reversement au-delà de 30 jours,Moyenne,Assureur C,,,,,,BR-C-20261023,"1 quittance(s), jusqu'à 34 jours",8844940,2026-09-19,92,Rappeler la règle des 30 jours (article 542),À traiter
+AN-074,Reversements,Reversement au-delà de 30 jours,Moyenne,Assureur A,,,,,,BR-A-20260821,"1 quittance(s), jusqu'à 49 jours",8184270,2026-07-03,170,Rappeler la règle des 30 jours (article 542),À traiter
+AN-075,Encaissements,Chèque revenu impayé,Moyenne,Assureur F,,Q000511,,2535786,,,,7790960,2026-08-08,134,Relancer le client : il n'est pas couvert (article 13),À traiter
+AN-076,Reversements,Reversement au-delà de 30 jours,Moyenne,Assureur E,,,,,,BR-E-20250606,"1 quittance(s), jusqu'à 53 jours",6072320,2025-04-14,615,Rappeler la règle des 30 jours (article 542),À traiter
+AN-077,Reversements,Reversement au-delà de 30 jours,Moyenne,Assureur A,,,,,,BR-A-20250919,"1 quittance(s), jusqu'à 42 jours",4542940,2025-08-08,499,Rappeler la règle des 30 jours (article 542),À traiter
+AN-078,Reversements,Reversement au-delà de 30 jours,Moyenne,Assureur B,,,,,,BR-B-20250815,"1 quittance(s), jusqu'à 35 jours",4441840,2025-07-11,527,Rappeler la règle des 30 jours (article 542),À traiter
+AN-079,Reversements,Reversement au-delà de 30 jours,Moyenne,Assureur B,,,,,,BR-B-20260904,"1 quittance(s), jusqu'à 40 jours",4441840,2026-07-26,147,Rappeler la règle des 30 jours (article 542),À traiter
+AN-080,Reversements,Reversement au-delà de 30 jours,Moyenne,Assureur C,,,,,,BR-C-20251003,"1 quittance(s), jusqu'à 33 jours",3644120,2025-08-31,476,Rappeler la règle des 30 jours (article 542),À traiter
+AN-081,Reversements,Reversement au-delà de 30 jours,Moyenne,Assureur F,,,,,,BR-F-20251128,"1 quittance(s), jusqu'à 32 jours",3311380,2025-10-27,419,Rappeler la règle des 30 jours (article 542),À traiter
+AN-082,Encaissements,Chèque revenu impayé,Moyenne,Assureur A,,Q000744,,8122059,,,,2920700,2025-03-26,634,Relancer le client : il n'est pas couvert (article 13),À traiter
+AN-083,Reversements,Reversement au-delà de 30 jours,Moyenne,Assureur A,,,,,,BR-A-20250704,"1 quittance(s), jusqu'à 35 jours",2740020,2025-05-30,569,Rappeler la règle des 30 jours (article 542),À traiter
+AN-084,Reversements,Reversement au-delà de 30 jours,Moyenne,Assureur A,,,,,,BR-A-20260626,"1 quittance(s), jusqu'à 33 jours",2740020,2026-05-24,210,Rappeler la règle des 30 jours (article 542),À traiter
+AN-085,Reversements,Reversement au-delà de 30 jours,Moyenne,Assureur F,,,,,,BR-F-20251226,"1 quittance(s), jusqu'à 32 jours",2407520,2025-11-24,391,Rappeler la règle des 30 jours (article 542),À traiter
+AN-086,Reversements,Reversement au-delà de 30 jours,Moyenne,Assureur C,,,,,,BR-C-20251107,"1 quittance(s), jusqu'à 32 jours",2188820,2025-10-06,440,Rappeler la règle des 30 jours (article 542),À traiter
+AN-087,Reversements,Reversement au-delà de 30 jours,Moyenne,Assureur A,,,,,,BR-A-20251024,"1 quittance(s), jusqu'à 55 jours",2093480,2025-08-30,477,Rappeler la règle des 30 jours (article 542),À traiter
+AN-088,Reversements,Reversement au-delà de 30 jours,Moyenne,Assureur D,,,,,,BR-D-20250829,"1 quittance(s), jusqu'à 50 jours",1875890,2025-07-10,528,Rappeler la règle des 30 jours (article 542),À traiter
+AN-089,Reversements,Reversement au-delà de 30 jours,Moyenne,Assureur A,,,,,,BR-A-20251031,"1 quittance(s), jusqu'à 49 jours",1711810,2025-09-12,464,Rappeler la règle des 30 jours (article 542),À traiter
+AN-090,Reversements,Reversement au-delà de 30 jours,Moyenne,Assureur D,,,,,,BR-D-20261120,"1 quittance(s), jusqu'à 48 jours",1664070,2026-10-03,78,Rappeler la règle des 30 jours (article 542),À traiter
+AN-091,Reversements,Reversement au-delà de 30 jours,Moyenne,Assureur F,,,,,,BR-F-20260102,"1 quittance(s), jusqu'à 42 jours",1145040,2025-11-21,394,Rappeler la règle des 30 jours (article 542),À traiter
+AN-092,Commissions,Commission reprise sans annulation,Moyenne,Assureur D,DAUT-00013,Q000064,,,,,,750530,2026-09-14,97,Contester la reprise,À traiter
+AN-093,Reversements,Reversement au-delà de 30 jours,Moyenne,Assureur C,,,,,,BR-C-20250425,"1 quittance(s), jusqu'à 38 jours",656500,2025-03-18,642,Rappeler la règle des 30 jours (article 542),À traiter
+AN-094,Reversements,Reversement au-delà de 30 jours,Moyenne,Assureur A,,,,,,BR-A-20260828,"1 quittance(s), jusqu'à 33 jours",623300,2026-07-26,147,Rappeler la règle des 30 jours (article 542),À traiter
+AN-095,Commissions,Commission compensée avec des primes non reversées,Moyenne,Assureur E,,,AV-E-2026-06,,,,,611205,2026-07-12,161,Demander le détail de la compensation,À traiter
+AN-096,Reversements,Reversement au-delà de 30 jours,Moyenne,Assureur A,,,,,,BR-A-20250418,"1 quittance(s), jusqu'à 32 jours",414910,2025-03-17,643,Rappeler la règle des 30 jours (article 542),À traiter
+AN-097,Reversements,Reversement au-delà de 30 jours,Moyenne,Assureur B,,,,,,BR-B-20260911,"1 quittance(s), jusqu'à 44 jours",403460,2026-07-29,144,Rappeler la règle des 30 jours (article 542),À traiter
+AN-098,Reversements,Reversement au-delà de 30 jours,Moyenne,Assureur B,,,,,,BR-B-20260724,"1 quittance(s), jusqu'à 37 jours",342780,2026-06-17,186,Rappeler la règle des 30 jours (article 542),À traiter
+AN-099,Reversements,Reversement au-delà de 30 jours,Moyenne,Assureur A,,,,,,BR-A-20260619,"1 quittance(s), jusqu'à 34 jours",337050,2026-05-16,218,Rappeler la règle des 30 jours (article 542),À traiter
+AN-100,Reversements,Reversement au-delà de 30 jours,Moyenne,Assureur E,,,,,,BR-E-20251107,"1 quittance(s), jusqu'à 34 jours",302130,2025-10-04,442,Rappeler la règle des 30 jours (article 542),À traiter
+AN-101,Reversements,Reversement au-delà de 30 jours,Moyenne,Assureur C,,,,,,BR-C-20250704,"1 quittance(s), jusqu'à 38 jours",286670,2025-05-27,572,Rappeler la règle des 30 jours (article 542),À traiter
+AN-102,Reversements,Reversement au-delà de 30 jours,Moyenne,Assureur B,,,,,,BR-B-20260501,"1 quittance(s), jusqu'à 46 jours",285520,2026-03-16,279,Rappeler la règle des 30 jours (article 542),À traiter
+AN-103,Encaissements,Chèque revenu impayé,Moyenne,Assureur B,,Q001668,,6970677,,,,275220,2026-09-03,108,Relancer le client : il n'est pas couvert (article 13),À traiter
+AN-104,Reversements,Reversement au-delà de 30 jours,Moyenne,Assureur F,,,,,,BR-F-20250627,"1 quittance(s), jusqu'à 73 jours",250600,2025-04-15,614,Rappeler la règle des 30 jours (article 542),À traiter
+AN-105,Reversements,Reversement au-delà de 30 jours,Moyenne,Assureur E,,,,,,BR-E-20251121,"1 quittance(s), jusqu'à 37 jours",220260,2025-10-15,431,Rappeler la règle des 30 jours (article 542),À traiter
+AN-106,Commissions,Fichier détaillé incomplet par rapport à l'avis,Moyenne,Assureur B,,,AV-B-2026-04,,,,,216270,2026-05-15,219,Redemander le fichier complet,À traiter
+AN-107,Reversements,Reversement au-delà de 30 jours,Moyenne,Assureur B,,,,,,BR-B-20260925,"2 quittance(s), jusqu'à 72 jours",216100,2026-07-15,158,Rappeler la règle des 30 jours (article 542),À traiter
+AN-108,Reversements,Reversement au-delà de 30 jours,Moyenne,Assureur B,,,,,,BR-B-20250530,"1 quittance(s), jusqu'à 35 jours",206520,2025-04-25,604,Rappeler la règle des 30 jours (article 542),À traiter
+AN-109,Commissions,Commission reprise sans annulation,Moyenne,Assureur A,AMRP-00028,Q000141,,,,,,194130,2026-10-15,66,Contester la reprise,À traiter
+AN-110,Reversements,Reversement au-delà de 30 jours,Moyenne,Assureur A,,,,,,BR-A-20250411,"1 quittance(s), jusqu'à 31 jours",190490,2025-03-11,649,Rappeler la règle des 30 jours (article 542),À traiter
+AN-111,Reversements,Reversement au-delà de 30 jours,Moyenne,Assureur C,,,,,,BR-C-20260102,"1 quittance(s), jusqu'à 31 jours",189920,2025-12-02,383,Rappeler la règle des 30 jours (article 542),À traiter
+AN-112,Reversements,Reversement au-delà de 30 jours,Moyenne,Assureur E,,,,,,BR-E-20251128,"1 quittance(s), jusqu'à 32 jours",181330,2025-10-27,419,Rappeler la règle des 30 jours (article 542),À traiter
+AN-113,Reversements,Reversement au-delà de 30 jours,Moyenne,Assureur A,,,,,,BR-A-20260424,"1 quittance(s), jusqu'à 62 jours",162440,2026-02-21,302,Rappeler la règle des 30 jours (article 542),À traiter
+AN-114,Encaissements,Chèque revenu impayé,Moyenne,Assureur D,,Q001362,,4689500,,,,156140,2026-08-14,128,Relancer le client : il n'est pas couvert (article 13),À traiter
+AN-115,Reversements,Reversement au-delà de 30 jours,Moyenne,Assureur C,,,,,,BR-C-20250801,"1 quittance(s), jusqu'à 47 jours",156140,2025-06-15,553,Rappeler la règle des 30 jours (article 542),À traiter
+AN-116,Encaissements,Chèque revenu impayé,Moyenne,Assureur F,,Q000948,,4511933,,,,146220,2026-08-22,120,Relancer le client : il n'est pas couvert (article 13),À traiter
+AN-117,Reversements,Reversement au-delà de 30 jours,Moyenne,Assureur A,,,,,,BR-A-20250321,"1 quittance(s), jusqu'à 34 jours",144690,2025-02-15,673,Rappeler la règle des 30 jours (article 542),À traiter
+AN-118,Reversements,Reversement au-delà de 30 jours,Moyenne,Assureur B,,,,,,BR-B-20250228,"1 quittance(s), jusqu'à 31 jours",130380,2025-01-28,691,Rappeler la règle des 30 jours (article 542),À traiter
+AN-119,Reversements,Reversement au-delà de 30 jours,Moyenne,Assureur B,,,,,,BR-B-20250221,"1 quittance(s), jusqu'à 31 jours",111480,2025-01-21,698,Rappeler la règle des 30 jours (article 542),À traiter
+AN-120,Reversements,Reversement au-delà de 30 jours,Moyenne,Assureur E,,,,,,BR-E-20251017,"1 quittance(s), jusqu'à 32 jours",103470,2025-09-15,461,Rappeler la règle des 30 jours (article 542),À traiter
+AN-121,Reversements,Reversement au-delà de 30 jours,Moyenne,Assureur D,,,,,,BR-D-20260213,"1 quittance(s), jusqu'à 39 jours",82550,2026-01-05,349,Rappeler la règle des 30 jours (article 542),À traiter
+AN-122,Reversements,Reversement au-delà de 30 jours,Moyenne,Assureur C,,,,,,BR-C-20260807,"1 quittance(s), jusqu'à 31 jours",61490,2026-07-07,166,Rappeler la règle des 30 jours (article 542),À traiter
+AN-123,Encaissements,Chèque revenu impayé,Moyenne,Assureur D,,Q001727,,2350821,,,,50800,2025-12-10,375,Relancer le client : il n'est pas couvert (article 13),À traiter
+AN-124,Reversements,Reversement au-delà de 30 jours,Moyenne,Assureur D,,,,,,BR-D-20250801,"1 quittance(s), jusqu'à 43 jours",50800,2025-06-19,549,Rappeler la règle des 30 jours (article 542),À traiter
+AN-125,Reversements,Reversement au-delà de 30 jours,Moyenne,Assureur D,,,,,,BR-D-20250711,"1 quittance(s), jusqu'à 32 jours",49660,2025-06-09,559,Rappeler la règle des 30 jours (article 542),À traiter
+AN-126,Reversements,Reversement au-delà de 30 jours,Moyenne,Assureur D,,,,,,BR-D-20261204,"1 quittance(s), jusqu'à 36 jours",42780,2026-10-29,52,Rappeler la règle des 30 jours (article 542),À traiter
+AN-127,Reversements,Reversement au-delà de 30 jours,Moyenne,Assureur E,,,,,,BR-E-20260320,"1 quittance(s), jusqu'à 42 jours",40500,2026-02-06,317,Rappeler la règle des 30 jours (article 542),À traiter
+AN-128,Reversements,Reversement au-delà de 30 jours,Moyenne,Assureur A,,,,,,BR-A-20250509,"1 quittance(s), jusqu'à 34 jours",39920,2025-04-05,624,Rappeler la règle des 30 jours (article 542),À traiter
+AN-129,Commissions,Commission reprise sans annulation,Moyenne,Assureur C,CAUT-00351,Q001301,,,,,,33840,2026-06-14,189,Contester la reprise,À traiter
+AN-130,Reversements,Remise sans décharge signée,Faible,Assureur F,,,,,,BR-F-20251107,,34649610,2025-11-07,408,Obtenir la décharge de l'assureur,À traiter
+AN-131,Reversements,Remise sans décharge signée,Faible,Assureur F,,,,,,BR-F-20251121,,28411300,2025-11-21,394,Obtenir la décharge de l'assureur,À traiter
+AN-132,Reversements,Remise sans décharge signée,Faible,Assureur B,,,,,,BR-B-20251205,,25974510,2025-12-05,380,Obtenir la décharge de l'assureur,À traiter
+AN-133,Reversements,Remise sans décharge signée,Faible,Assureur C,,,,,,BR-C-20250207,,17299470,2025-02-07,681,Obtenir la décharge de l'assureur,À traiter
+AN-134,Reversements,Remise sans décharge signée,Faible,Assureur A,,,,,,BR-A-20250718,,9593300,2025-07-18,520,Obtenir la décharge de l'assureur,À traiter
+AN-135,Reversements,Remise sans décharge signée,Faible,Assureur B,,,,,,BR-B-20250718,,7821150,2025-07-18,520,Obtenir la décharge de l'assureur,À traiter
+AN-136,Reversements,Remise sans décharge signée,Faible,Assureur C,,,,,,BR-C-20260508,,7454250,2026-05-08,226,Obtenir la décharge de l'assureur,À traiter
+AN-137,Reversements,Remise sans décharge signée,Faible,Assureur D,,,,,,BR-D-20261120,,2952610,2026-11-20,30,Obtenir la décharge de l'assureur,À traiter
+AN-138,Reversements,Remise sans décharge signée,Faible,Assureur A,,,,,,BR-A-20250321,,2884710,2025-03-21,639,Obtenir la décharge de l'assureur,À traiter
+AN-139,Reversements,Remise sans décharge signée,Faible,Assureur F,,,,,,BR-F-20250530,,1816390,2025-05-30,569,Obtenir la décharge de l'assureur,À traiter
+AN-140,Reversements,Remise sans décharge signée,Faible,Assureur B,,,,,,BR-B-20260410,,1444680,2026-04-10,254,Obtenir la décharge de l'assureur,À traiter
+AN-141,Reversements,Remise sans décharge signée,Faible,Assureur C,,,,,,BR-C-20260612,,1349760,2026-06-12,191,Obtenir la décharge de l'assureur,À traiter
+AN-142,Reversements,Remise sans décharge signée,Faible,Assureur C,,,,,,BR-C-20260605,,420910,2026-06-05,198,Obtenir la décharge de l'assureur,À traiter
+AN-143,Reversements,Remise sans décharge signée,Faible,Assureur C,,,,,,BR-C-20260130,,366090,2026-01-30,324,Obtenir la décharge de l'assureur,À traiter
+AN-144,Reversements,Remise sans décharge signée,Faible,Assureur D,,,,,,BR-D-20250711,,49660,2025-07-11,527,Obtenir la décharge de l'assureur,À traiter

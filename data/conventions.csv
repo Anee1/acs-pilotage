@@ -1,0 +1,37 @@
+assureur,branche,taux_pct,base,fait_generateur,valide_du,valide_au
+Assureur A,Automobile,13,Prime nette,Encaissement,2025-01-01,2026-12-31
+Assureur A,Santé,9,Prime nette,Encaissement,2025-01-01,2026-12-31
+Assureur A,Habitation,14,Prime nette,Encaissement,2025-01-01,2026-12-31
+Assureur A,Multirisque pro,15,Prime nette,Encaissement,2025-01-01,2026-12-31
+Assureur A,Incendie,12,Prime nette,Encaissement,2025-01-01,2026-12-31
+Assureur A,Vie et IFC,8,Prime nette,Encaissement,2025-01-01,2026-12-31
+Assureur B,Automobile,11,Prime nette,Encaissement,2025-01-01,2026-12-31
+Assureur B,Santé,10,Prime nette,Encaissement,2025-01-01,2026-12-31
+Assureur B,Habitation,15,Prime nette,Encaissement,2025-01-01,2026-12-31
+Assureur B,Multirisque pro,15,Prime nette,Encaissement,2025-01-01,2026-12-31
+Assureur B,Incendie,13,Prime nette,Encaissement,2025-01-01,2026-12-31
+Assureur B,Vie et IFC,9,Prime nette,Encaissement,2025-01-01,2026-12-31
+Assureur C,Automobile,12,Prime nette,Encaissement,2025-01-01,2026-12-31
+Assureur C,Santé,11,Prime nette,Encaissement,2025-01-01,2026-12-31
+Assureur C,Habitation,15,Prime nette,Encaissement,2025-01-01,2026-12-31
+Assureur C,Multirisque pro,14,Prime nette,Encaissement,2025-01-01,2026-12-31
+Assureur C,Incendie,13,Prime nette,Encaissement,2025-01-01,2026-12-31
+Assureur C,Vie et IFC,8,Prime nette,Encaissement,2025-01-01,2026-12-31
+Assureur D,Automobile,11,Prime nette,Encaissement,2025-01-01,2026-12-31
+Assureur D,Santé,10,Prime nette,Encaissement,2025-01-01,2026-12-31
+Assureur D,Habitation,14,Prime nette,Encaissement,2025-01-01,2026-12-31
+Assureur D,Multirisque pro,16,Prime nette,Encaissement,2025-01-01,2026-12-31
+Assureur D,Incendie,12,Prime nette,Encaissement,2025-01-01,2026-12-31
+Assureur D,Vie et IFC,9,Prime nette,Encaissement,2025-01-01,2026-12-31
+Assureur E,Automobile,12,Prime nette,Encaissement,2025-01-01,2026-12-31
+Assureur E,Santé,10,Prime nette,Encaissement,2025-01-01,2026-12-31
+Assureur E,Habitation,15,Prime nette,Encaissement,2025-01-01,2026-12-31
+Assureur E,Multirisque pro,16,Prime nette,Encaissement,2025-01-01,2026-12-31
+Assureur E,Incendie,11,Prime nette,Encaissement,2025-01-01,2026-12-31
+Assureur E,Vie et IFC,8,Prime nette,Encaissement,2025-01-01,2026-12-31
+Assureur F,Automobile,12,Prime nette,Encaissement,2025-01-01,2026-12-31
+Assureur F,Santé,11,Prime nette,Encaissement,2025-01-01,2026-12-31
+Assureur F,Habitation,15,Prime nette,Encaissement,2025-01-01,2026-12-31
+Assureur F,Multirisque pro,15,Prime nette,Encaissement,2025-01-01,2026-12-31
+Assureur F,Incendie,12,Prime nette,Encaissement,2025-01-01,2026-12-31
+Assureur F,Vie et IFC,8,Prime nette,Encaissement,2025-01-01,2026-12-31

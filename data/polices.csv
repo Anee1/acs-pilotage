@@ -1,0 +1,532 @@
+num_police,id_client,assureur,branche,date_effet,prime_annuelle_nette,fractionnement,mode_encaissement,producteur
+FSAN-00001,CLI-0001,Assureur F,Santé,2025-05-19,21321000.0,4,Assureur,Producteur 1
+AAUT-00002,CLI-0001,Assureur A,Automobile,2025-04-25,16538000.0,1,Assureur,Producteur 1
+FMRP-00003,CLI-0001,Assureur F,Multirisque pro,2025-02-12,5281000.0,1,Assureur,Producteur 1
+FSAN-00004,CLI-0002,Assureur F,Santé,2025-09-23,40981000.0,4,ACS,Producteur 2
+AAUT-00005,CLI-0002,Assureur A,Automobile,2025-03-01,12865000.0,4,Assureur,Producteur 2
+CSAN-00006,CLI-0003,Assureur C,Santé,2025-01-03,15555000.0,2,ACS,Producteur 5
+FAUT-00007,CLI-0003,Assureur F,Automobile,2025-11-10,3913000.0,4,ACS,Producteur 5
+DMRP-00008,CLI-0003,Assureur D,Multirisque pro,2025-04-21,5670000.0,2,Assureur,Producteur 5
+ASAN-00009,CLI-0004,Assureur A,Santé,2025-12-07,51653000.0,1,Assureur,Producteur 2
+AAUT-00010,CLI-0004,Assureur A,Automobile,2025-07-23,15783000.0,4,ACS,Producteur 2
+AINC-00011,CLI-0004,Assureur A,Incendie,2025-02-20,23847000.0,4,Assureur,Producteur 2
+CSAN-00012,CLI-0005,Assureur C,Santé,2025-06-16,30812000.0,4,ACS,Producteur 5
+DAUT-00013,CLI-0005,Assureur D,Automobile,2025-10-15,27292000.0,4,Assureur,Producteur 5
+DMRP-00014,CLI-0005,Assureur D,Multirisque pro,2025-12-28,7359000.0,4,ACS,Producteur 5
+FINC-00015,CLI-0005,Assureur F,Incendie,2025-04-11,4743000.0,1,Assureur,Producteur 5
+ASAN-00016,CLI-0006,Assureur A,Santé,2025-11-29,90304000.0,4,Assureur,Producteur 2
+CMRP-00017,CLI-0006,Assureur C,Multirisque pro,2025-12-19,13129000.0,4,Assureur,Producteur 2
+BVIE-00018,CLI-0006,Assureur B,Vie et IFC,2025-11-27,27172000.0,4,ACS,Producteur 2
+DSAN-00019,CLI-0007,Assureur D,Santé,2025-08-30,52192000.0,4,Assureur,Producteur 3
+AMRP-00020,CLI-0007,Assureur A,Multirisque pro,2025-05-10,11594000.0,1,ACS,Producteur 3
+CAUT-00021,CLI-0008,Assureur C,Automobile,2025-11-10,4442000.0,4,Assureur,Producteur 3
+AMRP-00022,CLI-0008,Assureur A,Multirisque pro,2025-02-02,4470000.0,4,ACS,Producteur 3
+FINC-00023,CLI-0008,Assureur F,Incendie,2025-10-12,10226000.0,4,Assureur,Producteur 3
+BSAN-00024,CLI-0009,Assureur B,Santé,2025-07-08,32485000.0,4,ACS,Producteur 1
+FINC-00025,CLI-0009,Assureur F,Incendie,2025-12-18,2887000.0,4,ACS,Producteur 1
+FSAN-00026,CLI-0010,Assureur F,Santé,2025-07-24,70461000.0,4,ACS,Producteur 3
+AAUT-00027,CLI-0011,Assureur A,Automobile,2025-02-21,7921000.0,4,ACS,Producteur 5
+AMRP-00028,CLI-0011,Assureur A,Multirisque pro,2025-07-30,5177000.0,4,Assureur,Producteur 5
+ASAN-00029,CLI-0012,Assureur A,Santé,2025-10-22,39885000.0,4,Assureur,Producteur 2
+CMRP-00030,CLI-0012,Assureur C,Multirisque pro,2025-12-13,2798000.0,1,Assureur,Producteur 2
+DMRP-00031,CLI-0013,Assureur D,Multirisque pro,2025-09-30,5726000.0,4,ACS,Producteur 1
+BVIE-00032,CLI-0013,Assureur B,Vie et IFC,2025-10-22,7875000.0,4,ACS,Producteur 1
+EAUT-00033,CLI-0014,Assureur E,Automobile,2025-09-23,16074000.0,1,ACS,Producteur 4
+BMRP-00034,CLI-0014,Assureur B,Multirisque pro,2025-05-09,3098000.0,4,ACS,Producteur 4
+EINC-00035,CLI-0014,Assureur E,Incendie,2025-03-10,14632000.0,4,Assureur,Producteur 4
+ESAN-00036,CLI-0015,Assureur E,Santé,2025-09-13,75383000.0,1,ACS,Producteur 4
+BAUT-00037,CLI-0015,Assureur B,Automobile,2025-10-01,11609000.0,1,Assureur,Producteur 4
+CMRP-00038,CLI-0015,Assureur C,Multirisque pro,2025-03-15,4175000.0,1,Assureur,Producteur 4
+BVIE-00039,CLI-0015,Assureur B,Vie et IFC,2025-01-25,25009000.0,1,ACS,Producteur 4
+ESAN-00040,CLI-0016,Assureur E,Santé,2025-10-04,32766000.0,1,Assureur,Producteur 1
+AMRP-00042,CLI-0016,Assureur A,Multirisque pro,2025-08-23,5893000.0,4,ACS,Producteur 1
+DVIE-00043,CLI-0016,Assureur D,Vie et IFC,2025-01-05,12434000.0,2,ACS,Producteur 1
+ASAN-00044,CLI-0017,Assureur A,Santé,2025-02-26,30032000.0,4,Assureur,Producteur 2
+EAUT-00045,CLI-0017,Assureur E,Automobile,2025-11-12,10173000.0,4,Assureur,Producteur 2
+CINC-00046,CLI-0017,Assureur C,Incendie,2025-07-24,15497000.0,4,ACS,Producteur 2
+EVIE-00047,CLI-0017,Assureur E,Vie et IFC,2025-12-23,7660000.0,4,Assureur,Producteur 2
+DSAN-00048,CLI-0018,Assureur D,Santé,2025-02-20,77361000.0,4,ACS,Producteur 2
+CAUT-00049,CLI-0018,Assureur C,Automobile,2025-08-29,19357000.0,1,ACS,Producteur 2
+ASAN-00050,CLI-0019,Assureur A,Santé,2025-06-15,33511000.0,4,Assureur,Producteur 3
+BAUT-00051,CLI-0019,Assureur B,Automobile,2025-04-18,9789000.0,4,ACS,Producteur 3
+BINC-00052,CLI-0019,Assureur B,Incendie,2025-03-19,8125000.0,1,ACS,Producteur 3
+ASAN-00053,CLI-0020,Assureur A,Santé,2025-05-11,33038000.0,2,ACS,Producteur 2
+EAUT-00054,CLI-0020,Assureur E,Automobile,2025-05-19,9638000.0,2,ACS,Producteur 2
+DSAN-00055,CLI-0021,Assureur D,Santé,2025-11-20,57259000.0,1,Assureur,Producteur 1
+FAUT-00056,CLI-0021,Assureur F,Automobile,2025-09-29,22721000.0,4,ACS,Producteur 1
+AVIE-00057,CLI-0021,Assureur A,Vie et IFC,2025-12-10,10159000.0,2,ACS,Producteur 1
+AAUT-00058,CLI-0022,Assureur A,Automobile,2025-11-20,38707000.0,4,ACS,Producteur 1
+AMRP-00059,CLI-0022,Assureur A,Multirisque pro,2025-08-28,7922000.0,4,ACS,Producteur 1
+CSAN-00060,CLI-0023,Assureur C,Santé,2025-05-23,57260000.0,4,ACS,Producteur 5
+BAUT-00061,CLI-0023,Assureur B,Automobile,2025-03-26,8139000.0,4,Assureur,Producteur 5
+CSAN-00062,CLI-0024,Assureur C,Santé,2025-07-24,30250000.0,4,ACS,Producteur 3
+AMRP-00063,CLI-0024,Assureur A,Multirisque pro,2025-12-12,7770000.0,2,Assureur,Producteur 3
+CINC-00064,CLI-0024,Assureur C,Incendie,2025-10-22,10738000.0,1,ACS,Producteur 3
+FAUT-00065,CLI-0025,Assureur F,Automobile,2025-05-26,14655000.0,4,Assureur,Producteur 1
+DMRP-00066,CLI-0025,Assureur D,Multirisque pro,2025-10-03,3042000.0,2,ACS,Producteur 1
+BINC-00067,CLI-0025,Assureur B,Incendie,2025-04-30,17176000.0,4,Assureur,Producteur 1
+FSAN-00068,CLI-0026,Assureur F,Santé,2025-03-20,32803000.0,4,Assureur,Producteur 3
+CSAN-00069,CLI-0027,Assureur C,Santé,2025-01-25,26287000.0,2,ACS,Producteur 4
+DMRP-00070,CLI-0027,Assureur D,Multirisque pro,2025-08-31,9645000.0,4,Assureur,Producteur 4
+CMRP-00071,CLI-0028,Assureur C,Multirisque pro,2025-01-06,3415000.0,2,Assureur,Producteur 4
+AINC-00072,CLI-0028,Assureur A,Incendie,2025-12-02,10854000.0,4,ACS,Producteur 4
+DSAN-00073,CLI-0029,Assureur D,Santé,2025-09-17,38099000.0,4,ACS,Producteur 1
+AAUT-00074,CLI-0029,Assureur A,Automobile,2025-06-15,11764000.0,2,ACS,Producteur 1
+EMRP-00075,CLI-0029,Assureur E,Multirisque pro,2025-01-12,5269000.0,2,Assureur,Producteur 1
+CINC-00076,CLI-0029,Assureur C,Incendie,2025-05-20,5300000.0,1,Assureur,Producteur 1
+DSAN-00077,CLI-0030,Assureur D,Santé,2025-07-09,20520000.0,1,Assureur,Producteur 2
+DAUT-00078,CLI-0030,Assureur D,Automobile,2025-08-17,15835000.0,2,ACS,Producteur 2
+FINC-00079,CLI-0030,Assureur F,Incendie,2025-08-22,12538000.0,2,ACS,Producteur 2
+BMRP-00080,CLI-0031,Assureur B,Multirisque pro,2025-06-17,7445000.0,4,ACS,Producteur 5
+CVIE-00081,CLI-0031,Assureur C,Vie et IFC,2025-12-12,19237000.0,4,Assureur,Producteur 5
+BSAN-00082,CLI-0032,Assureur B,Santé,2025-09-03,129099000.0,1,ACS,Producteur 3
+DAUT-00083,CLI-0032,Assureur D,Automobile,2025-01-07,8226000.0,1,Assureur,Producteur 3
+AMRP-00084,CLI-0032,Assureur A,Multirisque pro,2025-06-16,4692000.0,4,Assureur,Producteur 3
+FINC-00085,CLI-0032,Assureur F,Incendie,2025-11-10,17974000.0,4,Assureur,Producteur 3
+CMRP-00086,CLI-0033,Assureur C,Multirisque pro,2025-12-14,4009000.0,1,ACS,Producteur 2
+AINC-00087,CLI-0033,Assureur A,Incendie,2025-06-12,8703000.0,1,Assureur,Producteur 2
+CVIE-00088,CLI-0033,Assureur C,Vie et IFC,2025-11-25,21987000.0,4,ACS,Producteur 2
+ESAN-00089,CLI-0034,Assureur E,Santé,2025-04-09,35085000.0,4,ACS,Producteur 3
+BAUT-00090,CLI-0034,Assureur B,Automobile,2025-01-25,42615000.0,4,ACS,Producteur 3
+FMRP-00091,CLI-0034,Assureur F,Multirisque pro,2025-10-11,5088000.0,2,ACS,Producteur 3
+ASAN-00092,CLI-0035,Assureur A,Santé,2025-08-03,44239000.0,4,Assureur,Producteur 5
+BAUT-00093,CLI-0035,Assureur B,Automobile,2025-04-08,7662000.0,1,ACS,Producteur 5
+CAUT-00094,CLI-0036,Assureur C,Automobile,2025-02-02,15935000.0,1,ACS,Producteur 5
+AVIE-00095,CLI-0036,Assureur A,Vie et IFC,2025-07-26,24833000.0,4,Assureur,Producteur 5
+FAUT-00096,CLI-0037,Assureur F,Automobile,2025-06-20,4419000.0,4,ACS,Producteur 2
+BINC-00097,CLI-0037,Assureur B,Incendie,2025-06-09,19530000.0,2,ACS,Producteur 2
+EVIE-00098,CLI-0037,Assureur E,Vie et IFC,2025-01-26,17004000.0,4,Assureur,Producteur 2
+DSAN-00099,CLI-0038,Assureur D,Santé,2025-01-08,31613000.0,1,ACS,Producteur 1
+DSAN-00100,CLI-0039,Assureur D,Santé,2025-07-25,65289000.0,1,Assureur,Producteur 3
+AAUT-00101,CLI-0039,Assureur A,Automobile,2025-06-24,7126000.0,1,ACS,Producteur 3
+CMRP-00102,CLI-0039,Assureur C,Multirisque pro,2025-04-10,9640000.0,1,ACS,Producteur 3
+AINC-00103,CLI-0039,Assureur A,Incendie,2025-03-12,9146000.0,1,Assureur,Producteur 3
+DVIE-00104,CLI-0039,Assureur D,Vie et IFC,2025-08-20,6956000.0,2,Assureur,Producteur 3
+BMRP-00105,CLI-0040,Assureur B,Multirisque pro,2025-03-27,3350000.0,4,ACS,Producteur 4
+DSAN-00106,CLI-0041,Assureur D,Santé,2025-01-11,83277000.0,2,Assureur,Producteur 4
+BVIE-00107,CLI-0041,Assureur B,Vie et IFC,2025-05-30,37606000.0,1,Assureur,Producteur 4
+ASAN-00108,CLI-0042,Assureur A,Santé,2025-09-28,53067000.0,4,Assureur,Producteur 1
+EAUT-00109,CLI-0042,Assureur E,Automobile,2025-05-24,33633000.0,1,Assureur,Producteur 1
+FMRP-00110,CLI-0042,Assureur F,Multirisque pro,2025-09-26,11481000.0,4,ACS,Producteur 1
+FVIE-00111,CLI-0042,Assureur F,Vie et IFC,2025-04-20,27130000.0,4,ACS,Producteur 1
+FMRP-00112,CLI-0043,Assureur F,Multirisque pro,2025-05-20,32378000.0,2,ACS,Producteur 2
+BSAN-00113,CLI-0044,Assureur B,Santé,2025-08-19,86785000.0,1,ACS,Producteur 4
+BMRP-00114,CLI-0044,Assureur B,Multirisque pro,2025-08-17,3080000.0,4,Assureur,Producteur 4
+FINC-00115,CLI-0044,Assureur F,Incendie,2025-07-17,8323000.0,4,ACS,Producteur 4
+CAUT-00116,CLI-0045,Assureur C,Automobile,2025-12-30,20595000.0,1,Assureur,Producteur 2
+AMRP-00117,CLI-0045,Assureur A,Multirisque pro,2025-05-29,6570000.0,2,Assureur,Producteur 2
+ASAN-00118,CLI-0046,Assureur A,Santé,2025-06-06,31857000.0,2,ACS,Producteur 4
+BMRP-00119,CLI-0046,Assureur B,Multirisque pro,2025-02-09,8714000.0,1,Assureur,Producteur 4
+AINC-00120,CLI-0046,Assureur A,Incendie,2025-07-15,13723000.0,2,ACS,Producteur 4
+DAUT-00121,CLI-0047,Assureur D,Automobile,2025-11-29,11402000.0,1,ACS,Producteur 2
+BVIE-00122,CLI-0047,Assureur B,Vie et IFC,2025-06-01,13892000.0,4,ACS,Producteur 2
+FSAN-00123,CLI-0048,Assureur F,Santé,2025-01-18,93167000.0,4,ACS,Producteur 5
+DAUT-00124,CLI-0048,Assureur D,Automobile,2025-07-09,6466000.0,4,ACS,Producteur 5
+CMRP-00125,CLI-0048,Assureur C,Multirisque pro,2025-11-01,7183000.0,1,ACS,Producteur 5
+AINC-00126,CLI-0048,Assureur A,Incendie,2025-05-21,12851000.0,4,Assureur,Producteur 5
+DSAN-00127,CLI-0049,Assureur D,Santé,2025-12-16,28110000.0,4,Assureur,Producteur 3
+FAUT-00128,CLI-0049,Assureur F,Automobile,2025-01-24,11548000.0,1,Assureur,Producteur 3
+FMRP-00129,CLI-0049,Assureur F,Multirisque pro,2025-11-16,7623000.0,4,ACS,Producteur 3
+BSAN-00130,CLI-0050,Assureur B,Santé,2025-06-08,34462000.0,4,ACS,Producteur 3
+FAUT-00131,CLI-0050,Assureur F,Automobile,2025-05-02,28618000.0,4,ACS,Producteur 3
+AVIE-00132,CLI-0050,Assureur A,Vie et IFC,2025-03-05,2889000.0,4,Assureur,Producteur 3
+ESAN-00133,CLI-0051,Assureur E,Santé,2025-09-02,52591000.0,4,ACS,Producteur 4
+BAUT-00134,CLI-0051,Assureur B,Automobile,2025-09-23,4987000.0,2,Assureur,Producteur 4
+EMRP-00135,CLI-0051,Assureur E,Multirisque pro,2025-11-22,11964000.0,4,Assureur,Producteur 4
+FINC-00136,CLI-0051,Assureur F,Incendie,2025-04-02,27705000.0,4,ACS,Producteur 4
+CVIE-00137,CLI-0051,Assureur C,Vie et IFC,2025-09-27,24301000.0,2,Assureur,Producteur 4
+BSAN-00138,CLI-0052,Assureur B,Santé,2025-02-28,26050000.0,4,ACS,Producteur 3
+BAUT-00139,CLI-0052,Assureur B,Automobile,2025-11-07,21733000.0,1,ACS,Producteur 3
+AINC-00140,CLI-0052,Assureur A,Incendie,2025-08-03,9001000.0,2,ACS,Producteur 3
+BSAN-00141,CLI-0053,Assureur B,Santé,2025-08-20,29143000.0,2,ACS,Producteur 3
+EAUT-00142,CLI-0053,Assureur E,Automobile,2025-05-01,12155000.0,2,Assureur,Producteur 3
+DMRP-00143,CLI-0053,Assureur D,Multirisque pro,2025-06-28,5717000.0,1,ACS,Producteur 3
+CSAN-00144,CLI-0054,Assureur C,Santé,2025-07-28,28400000.0,4,Assureur,Producteur 2
+EMRP-00145,CLI-0054,Assureur E,Multirisque pro,2025-03-01,2685000.0,4,Assureur,Producteur 2
+AVIE-00146,CLI-0054,Assureur A,Vie et IFC,2025-05-18,6508000.0,4,ACS,Producteur 2
+CAUT-00147,CLI-0055,Assureur C,Automobile,2025-10-17,11678000.0,2,Assureur,Producteur 1
+AVIE-00148,CLI-0055,Assureur A,Vie et IFC,2025-02-20,9485000.0,4,ACS,Producteur 1
+DSAN-00149,CLI-0056,Assureur D,Santé,2025-12-05,38223000.0,4,Assureur,Producteur 4
+CINC-00150,CLI-0056,Assureur C,Incendie,2025-08-31,11089000.0,4,ACS,Producteur 4
+ASAN-00151,CLI-0057,Assureur A,Santé,2025-08-05,53264000.0,4,ACS,Producteur 4
+EAUT-00152,CLI-0057,Assureur E,Automobile,2025-04-01,6366000.0,4,ACS,Producteur 4
+CMRP-00153,CLI-0057,Assureur C,Multirisque pro,2025-11-26,4628000.0,4,ACS,Producteur 4
+BSAN-00154,CLI-0058,Assureur B,Santé,2025-02-22,57783000.0,4,Assureur,Producteur 3
+AAUT-00155,CLI-0058,Assureur A,Automobile,2025-06-03,10014000.0,1,Assureur,Producteur 3
+AMRP-00156,CLI-0058,Assureur A,Multirisque pro,2025-10-03,5441000.0,4,ACS,Producteur 3
+EINC-00157,CLI-0058,Assureur E,Incendie,2025-01-02,21126000.0,4,ACS,Producteur 3
+BSAN-00158,CLI-0059,Assureur B,Santé,2025-05-15,74677000.0,1,ACS,Producteur 4
+AVIE-00159,CLI-0059,Assureur A,Vie et IFC,2025-03-11,10116000.0,4,ACS,Producteur 4
+ASAN-00160,CLI-0060,Assureur A,Santé,2025-09-09,17965000.0,4,ACS,Producteur 3
+AAUT-00161,CLI-0061,Assureur A,Automobile,2025-10-25,22775000.0,4,ACS,Producteur 5
+DINC-00162,CLI-0061,Assureur D,Incendie,2025-01-27,27913000.0,4,ACS,Producteur 5
+DVIE-00163,CLI-0061,Assureur D,Vie et IFC,2025-07-09,7578000.0,4,Assureur,Producteur 5
+DSAN-00164,CLI-0062,Assureur D,Santé,2025-03-12,34065000.0,1,ACS,Producteur 1
+BMRP-00165,CLI-0062,Assureur B,Multirisque pro,2025-06-21,4383000.0,4,Assureur,Producteur 1
+DVIE-00166,CLI-0062,Assureur D,Vie et IFC,2025-09-17,9210000.0,1,ACS,Producteur 1
+CMRP-00167,CLI-0063,Assureur C,Multirisque pro,2025-06-30,7559000.0,4,ACS,Producteur 4
+EINC-00169,CLI-0064,Assureur E,Incendie,2025-03-06,6327000.0,4,Assureur,Producteur 5
+FSAN-00170,CLI-0065,Assureur F,Santé,2025-02-12,34124000.0,4,Assureur,Producteur 2
+EAUT-00171,CLI-0065,Assureur E,Automobile,2025-03-13,20509000.0,2,ACS,Producteur 2
+AINC-00172,CLI-0065,Assureur A,Incendie,2025-12-11,19757000.0,1,ACS,Producteur 2
+BSAN-00173,CLI-0066,Assureur B,Santé,2025-02-02,50543000.0,1,ACS,Producteur 4
+CAUT-00174,CLI-0066,Assureur C,Automobile,2025-02-23,12643000.0,4,ACS,Producteur 4
+CMRP-00175,CLI-0066,Assureur C,Multirisque pro,2025-08-10,13979000.0,4,Assureur,Producteur 4
+ASAN-00176,CLI-0067,Assureur A,Santé,2025-07-05,126526000.0,4,ACS,Producteur 2
+BAUT-00177,CLI-0067,Assureur B,Automobile,2025-02-16,13245000.0,4,ACS,Producteur 2
+AMRP-00178,CLI-0067,Assureur A,Multirisque pro,2025-10-12,3920000.0,4,ACS,Producteur 2
+BINC-00179,CLI-0067,Assureur B,Incendie,2025-03-11,6283000.0,4,ACS,Producteur 2
+FSAN-00180,CLI-0068,Assureur F,Santé,2025-04-16,64681000.0,4,Assureur,Producteur 1
+CMRP-00181,CLI-0068,Assureur C,Multirisque pro,2025-08-22,5616000.0,1,ACS,Producteur 1
+DINC-00182,CLI-0068,Assureur D,Incendie,2025-07-08,22783000.0,4,Assureur,Producteur 1
+AMRP-00183,CLI-0069,Assureur A,Multirisque pro,2025-02-05,10505000.0,2,Assureur,Producteur 5
+BVIE-00184,CLI-0069,Assureur B,Vie et IFC,2025-07-06,15430000.0,4,ACS,Producteur 5
+BSAN-00185,CLI-0070,Assureur B,Santé,2025-12-10,45788000.0,1,ACS,Producteur 3
+BINC-00186,CLI-0070,Assureur B,Incendie,2025-02-03,2519000.0,4,Assureur,Producteur 3
+BVIE-00187,CLI-0070,Assureur B,Vie et IFC,2025-10-05,27599000.0,4,ACS,Producteur 3
+DAUT-00188,CLI-0071,Assureur D,Automobile,2025-04-01,566000.0,1,Assureur,Producteur 3
+EAUT-00189,CLI-0072,Assureur E,Automobile,2025-09-16,519000.0,2,ACS,Producteur 1
+ESAN-00190,CLI-0072,Assureur E,Santé,2025-01-08,1173000.0,1,ACS,Producteur 1
+AAUT-00191,CLI-0073,Assureur A,Automobile,2025-03-14,239000.0,1,Assureur,Producteur 3
+ASAN-00192,CLI-0073,Assureur A,Santé,2025-02-16,1397000.0,1,Assureur,Producteur 3
+BAUT-00193,CLI-0074,Assureur B,Automobile,2025-01-10,96000.0,1,ACS,Producteur 3
+AAUT-00194,CLI-0075,Assureur A,Automobile,2025-07-31,169000.0,2,Assureur,Producteur 2
+FHAB-00195,CLI-0075,Assureur F,Habitation,2025-06-01,291000.0,2,Assureur,Producteur 2
+DSAN-00196,CLI-0075,Assureur D,Santé,2025-04-29,385000.0,1,Assureur,Producteur 2
+AVIE-00197,CLI-0075,Assureur A,Vie et IFC,2025-12-30,728000.0,1,ACS,Producteur 2
+BAUT-00198,CLI-0076,Assureur B,Automobile,2025-02-12,386000.0,1,ACS,Producteur 1
+DHAB-00199,CLI-0076,Assureur D,Habitation,2025-12-10,215000.0,1,ACS,Producteur 1
+EAUT-00200,CLI-0077,Assureur E,Automobile,2025-12-27,243000.0,1,Assureur,Producteur 3
+DAUT-00201,CLI-0078,Assureur D,Automobile,2025-07-01,153000.0,2,Assureur,Producteur 1
+EAUT-00202,CLI-0079,Assureur E,Automobile,2025-06-05,186000.0,1,Assureur,Producteur 1
+AAUT-00203,CLI-0080,Assureur A,Automobile,2025-06-30,308000.0,1,ACS,Producteur 1
+CAUT-00204,CLI-0081,Assureur C,Automobile,2025-05-31,355000.0,1,Assureur,Producteur 5
+AAUT-00205,CLI-0082,Assureur A,Automobile,2025-07-30,407000.0,2,Assureur,Producteur 1
+EHAB-00206,CLI-0082,Assureur E,Habitation,2025-01-20,224000.0,2,Assureur,Producteur 1
+CAUT-00207,CLI-0083,Assureur C,Automobile,2025-06-20,84000.0,1,ACS,Producteur 5
+AVIE-00208,CLI-0083,Assureur A,Vie et IFC,2025-08-18,1824000.0,1,ACS,Producteur 5
+FAUT-00209,CLI-0084,Assureur F,Automobile,2025-10-21,698000.0,2,ACS,Producteur 5
+AAUT-00210,CLI-0085,Assureur A,Automobile,2025-10-05,306000.0,1,ACS,Producteur 4
+BAUT-00211,CLI-0086,Assureur B,Automobile,2025-08-29,219000.0,1,Assureur,Producteur 4
+EHAB-00212,CLI-0086,Assureur E,Habitation,2025-10-07,154000.0,1,ACS,Producteur 4
+EAUT-00213,CLI-0087,Assureur E,Automobile,2025-10-03,224000.0,1,Assureur,Producteur 5
+CAUT-00214,CLI-0088,Assureur C,Automobile,2025-12-13,823000.0,2,Assureur,Producteur 1
+BAUT-00215,CLI-0089,Assureur B,Automobile,2025-06-23,292000.0,1,ACS,Producteur 4
+BAUT-00216,CLI-0090,Assureur B,Automobile,2025-09-26,166000.0,1,ACS,Producteur 1
+AAUT-00217,CLI-0091,Assureur A,Automobile,2025-06-15,233000.0,2,ACS,Producteur 2
+AAUT-00218,CLI-0092,Assureur A,Automobile,2025-04-05,194000.0,1,Assureur,Producteur 5
+AAUT-00219,CLI-0093,Assureur A,Automobile,2025-08-02,355000.0,1,ACS,Producteur 4
+CHAB-00220,CLI-0093,Assureur C,Habitation,2025-03-28,269000.0,1,ACS,Producteur 4
+CAUT-00221,CLI-0094,Assureur C,Automobile,2025-07-03,284000.0,2,ACS,Producteur 5
+BHAB-00222,CLI-0094,Assureur B,Habitation,2025-04-11,104000.0,1,Assureur,Producteur 5
+EVIE-00223,CLI-0094,Assureur E,Vie et IFC,2025-10-30,663000.0,2,Assureur,Producteur 5
+BAUT-00224,CLI-0095,Assureur B,Automobile,2025-09-27,425000.0,1,ACS,Producteur 3
+ASAN-00225,CLI-0095,Assureur A,Santé,2025-07-10,538000.0,1,ACS,Producteur 3
+BAUT-00226,CLI-0096,Assureur B,Automobile,2025-12-22,538000.0,1,ACS,Producteur 3
+BAUT-00227,CLI-0097,Assureur B,Automobile,2025-01-19,527000.0,1,Assureur,Producteur 3
+FAUT-00228,CLI-0098,Assureur F,Automobile,2025-08-15,423000.0,1,ACS,Producteur 1
+AHAB-00229,CLI-0098,Assureur A,Habitation,2025-10-28,72000.0,1,Assureur,Producteur 1
+DAUT-00230,CLI-0099,Assureur D,Automobile,2025-12-25,217000.0,1,Assureur,Producteur 3
+EHAB-00231,CLI-0099,Assureur E,Habitation,2025-10-18,91000.0,1,Assureur,Producteur 3
+BAUT-00232,CLI-0100,Assureur B,Automobile,2025-11-16,186000.0,1,ACS,Producteur 3
+BVIE-00233,CLI-0100,Assureur B,Vie et IFC,2025-01-13,1199000.0,1,ACS,Producteur 3
+DAUT-00234,CLI-0101,Assureur D,Automobile,2025-09-23,235000.0,1,ACS,Producteur 3
+CAUT-00235,CLI-0102,Assureur C,Automobile,2025-05-12,396000.0,1,ACS,Producteur 1
+AAUT-00236,CLI-0103,Assureur A,Automobile,2025-01-04,208000.0,1,ACS,Producteur 3
+AHAB-00237,CLI-0103,Assureur A,Habitation,2025-02-15,72000.0,2,ACS,Producteur 3
+BAUT-00238,CLI-0104,Assureur B,Automobile,2025-05-29,295000.0,1,ACS,Producteur 5
+DHAB-00239,CLI-0104,Assureur D,Habitation,2025-10-14,33000.0,1,ACS,Producteur 5
+AAUT-00240,CLI-0105,Assureur A,Automobile,2025-11-07,229000.0,2,ACS,Producteur 5
+BAUT-00241,CLI-0106,Assureur B,Automobile,2025-01-04,620000.0,1,ACS,Producteur 1
+DAUT-00242,CLI-0107,Assureur D,Automobile,2025-06-06,719000.0,2,ACS,Producteur 1
+BHAB-00243,CLI-0107,Assureur B,Habitation,2025-06-03,299000.0,2,Assureur,Producteur 1
+BAUT-00244,CLI-0108,Assureur B,Automobile,2025-03-14,444000.0,1,ACS,Producteur 4
+CSAN-00245,CLI-0108,Assureur C,Santé,2025-05-08,246000.0,1,ACS,Producteur 4
+DAUT-00246,CLI-0109,Assureur D,Automobile,2025-08-08,156000.0,1,ACS,Producteur 4
+BAUT-00247,CLI-0110,Assureur B,Automobile,2025-07-13,338000.0,1,ACS,Producteur 2
+FHAB-00248,CLI-0110,Assureur F,Habitation,2025-08-22,71000.0,1,ACS,Producteur 2
+CAUT-00249,CLI-0111,Assureur C,Automobile,2025-08-19,267000.0,2,Assureur,Producteur 5
+AHAB-00250,CLI-0111,Assureur A,Habitation,2025-12-29,170000.0,1,Assureur,Producteur 5
+DSAN-00251,CLI-0111,Assureur D,Santé,2025-01-07,467000.0,1,ACS,Producteur 5
+BAUT-00252,CLI-0112,Assureur B,Automobile,2025-08-16,220000.0,2,ACS,Producteur 5
+AHAB-00253,CLI-0112,Assureur A,Habitation,2025-07-17,227000.0,1,Assureur,Producteur 5
+CHAB-00254,CLI-0113,Assureur C,Habitation,2025-12-16,242000.0,1,ACS,Producteur 4
+ESAN-00255,CLI-0113,Assureur E,Santé,2025-07-30,842000.0,1,ACS,Producteur 4
+AAUT-00256,CLI-0114,Assureur A,Automobile,2025-05-05,145000.0,1,ACS,Producteur 5
+BSAN-00257,CLI-0114,Assureur B,Santé,2025-10-17,294000.0,2,ACS,Producteur 5
+EAUT-00258,CLI-0115,Assureur E,Automobile,2025-08-21,210000.0,2,ACS,Producteur 5
+BVIE-00259,CLI-0115,Assureur B,Vie et IFC,2025-11-28,469000.0,1,ACS,Producteur 5
+FAUT-00260,CLI-0116,Assureur F,Automobile,2025-02-07,389000.0,1,ACS,Producteur 3
+FSAN-00261,CLI-0116,Assureur F,Santé,2025-06-27,274000.0,2,Assureur,Producteur 3
+FAUT-00262,CLI-0117,Assureur F,Automobile,2025-01-31,363000.0,1,ACS,Producteur 4
+FSAN-00263,CLI-0117,Assureur F,Santé,2025-04-29,217000.0,1,ACS,Producteur 4
+EAUT-00264,CLI-0118,Assureur E,Automobile,2025-06-15,773000.0,2,Assureur,Producteur 4
+BSAN-00265,CLI-0118,Assureur B,Santé,2025-06-13,539000.0,1,ACS,Producteur 4
+EAUT-00266,CLI-0119,Assureur E,Automobile,2025-03-04,628000.0,1,ACS,Producteur 1
+EVIE-00267,CLI-0119,Assureur E,Vie et IFC,2025-01-10,628000.0,1,Assureur,Producteur 1
+CAUT-00268,CLI-0120,Assureur C,Automobile,2025-04-17,203000.0,2,ACS,Producteur 4
+BAUT-00269,CLI-0121,Assureur B,Automobile,2025-04-17,342000.0,1,ACS,Producteur 3
+FAUT-00270,CLI-0122,Assureur F,Automobile,2025-04-04,768000.0,1,ACS,Producteur 4
+AAUT-00271,CLI-0123,Assureur A,Automobile,2025-07-10,63000.0,2,ACS,Producteur 2
+DHAB-00272,CLI-0123,Assureur D,Habitation,2025-01-11,119000.0,2,Assureur,Producteur 2
+BAUT-00273,CLI-0124,Assureur B,Automobile,2025-10-19,303000.0,1,ACS,Producteur 2
+AHAB-00274,CLI-0124,Assureur A,Habitation,2025-03-21,142000.0,1,Assureur,Producteur 2
+FAUT-00275,CLI-0125,Assureur F,Automobile,2025-09-12,172000.0,1,ACS,Producteur 4
+DVIE-00276,CLI-0126,Assureur D,Vie et IFC,2025-05-06,1058000.0,1,Assureur,Producteur 3
+AAUT-00277,CLI-0127,Assureur A,Automobile,2025-01-26,427000.0,1,ACS,Producteur 5
+DHAB-00278,CLI-0127,Assureur D,Habitation,2025-09-20,205000.0,1,ACS,Producteur 5
+EVIE-00279,CLI-0127,Assureur E,Vie et IFC,2025-04-07,757000.0,1,ACS,Producteur 5
+BAUT-00280,CLI-0128,Assureur B,Automobile,2025-07-22,157000.0,1,Assureur,Producteur 2
+EHAB-00281,CLI-0128,Assureur E,Habitation,2025-04-16,422000.0,1,Assureur,Producteur 2
+CAUT-00282,CLI-0129,Assureur C,Automobile,2025-03-14,569000.0,1,ACS,Producteur 3
+AAUT-00283,CLI-0130,Assureur A,Automobile,2025-12-30,341000.0,2,ACS,Producteur 2
+BAUT-00284,CLI-0131,Assureur B,Automobile,2025-02-16,85000.0,1,Assureur,Producteur 2
+AAUT-00286,CLI-0133,Assureur A,Automobile,2025-06-20,793000.0,1,ACS,Producteur 1
+AHAB-00287,CLI-0133,Assureur A,Habitation,2025-05-06,449000.0,1,ACS,Producteur 1
+FAUT-00288,CLI-0134,Assureur F,Automobile,2025-04-20,265000.0,1,ACS,Producteur 4
+CAUT-00289,CLI-0135,Assureur C,Automobile,2025-12-11,169000.0,1,ACS,Producteur 3
+CAUT-00290,CLI-0136,Assureur C,Automobile,2025-11-28,954000.0,1,Assureur,Producteur 1
+CSAN-00291,CLI-0136,Assureur C,Santé,2025-10-13,461000.0,1,Assureur,Producteur 1
+CAUT-00292,CLI-0137,Assureur C,Automobile,2025-06-05,1383000.0,2,ACS,Producteur 2
+FHAB-00293,CLI-0137,Assureur F,Habitation,2025-07-16,113000.0,2,Assureur,Producteur 2
+BAUT-00294,CLI-0138,Assureur B,Automobile,2025-11-15,168000.0,1,ACS,Producteur 1
+EAUT-00295,CLI-0139,Assureur E,Automobile,2025-02-03,494000.0,1,Assureur,Producteur 4
+FHAB-00296,CLI-0139,Assureur F,Habitation,2025-05-20,135000.0,2,Assureur,Producteur 4
+FAUT-00297,CLI-0140,Assureur F,Automobile,2025-02-12,153000.0,1,ACS,Producteur 4
+BVIE-00298,CLI-0141,Assureur B,Vie et IFC,2025-02-13,460000.0,1,ACS,Producteur 1
+FAUT-00299,CLI-0142,Assureur F,Automobile,2025-04-09,322000.0,1,ACS,Producteur 2
+BAUT-00300,CLI-0143,Assureur B,Automobile,2025-08-08,186000.0,1,ACS,Producteur 1
+BAUT-00301,CLI-0144,Assureur B,Automobile,2025-07-01,372000.0,1,Assureur,Producteur 2
+FHAB-00302,CLI-0144,Assureur F,Habitation,2025-05-05,191000.0,1,ACS,Producteur 2
+DAUT-00303,CLI-0145,Assureur D,Automobile,2025-09-16,1070000.0,1,ACS,Producteur 4
+BAUT-00304,CLI-0146,Assureur B,Automobile,2025-01-15,696000.0,2,ACS,Producteur 5
+DAUT-00305,CLI-0147,Assureur D,Automobile,2025-08-17,95000.0,1,Assureur,Producteur 1
+BHAB-00306,CLI-0147,Assureur B,Habitation,2025-08-07,91000.0,1,Assureur,Producteur 1
+FAUT-00307,CLI-0148,Assureur F,Automobile,2025-03-01,624000.0,1,Assureur,Producteur 1
+BSAN-00308,CLI-0148,Assureur B,Santé,2025-07-11,678000.0,1,ACS,Producteur 1
+AAUT-00309,CLI-0149,Assureur A,Automobile,2025-07-12,455000.0,1,ACS,Producteur 5
+EAUT-00311,CLI-0150,Assureur E,Automobile,2025-03-29,208000.0,2,Assureur,Producteur 3
+BHAB-00312,CLI-0150,Assureur B,Habitation,2025-08-30,130000.0,1,Assureur,Producteur 3
+AAUT-00313,CLI-0151,Assureur A,Automobile,2025-11-24,691000.0,2,ACS,Producteur 5
+BHAB-00314,CLI-0151,Assureur B,Habitation,2025-08-13,87000.0,1,ACS,Producteur 5
+FVIE-00315,CLI-0151,Assureur F,Vie et IFC,2025-03-14,1036000.0,1,Assureur,Producteur 5
+BAUT-00316,CLI-0152,Assureur B,Automobile,2025-04-08,435000.0,1,Assureur,Producteur 4
+BHAB-00317,CLI-0152,Assureur B,Habitation,2025-05-05,41000.0,2,ACS,Producteur 4
+CHAB-00318,CLI-0153,Assureur C,Habitation,2025-04-08,80000.0,1,ACS,Producteur 5
+AAUT-00319,CLI-0154,Assureur A,Automobile,2025-10-14,144000.0,1,Assureur,Producteur 5
+ASAN-00320,CLI-0154,Assureur A,Santé,2025-08-16,412000.0,1,ACS,Producteur 5
+AAUT-00321,CLI-0155,Assureur A,Automobile,2025-01-14,392000.0,1,ACS,Producteur 3
+CAUT-00322,CLI-0156,Assureur C,Automobile,2025-01-08,597000.0,2,ACS,Producteur 3
+CAUT-00323,CLI-0157,Assureur C,Automobile,2025-05-29,195000.0,2,Assureur,Producteur 3
+CVIE-00324,CLI-0157,Assureur C,Vie et IFC,2025-03-09,574000.0,2,Assureur,Producteur 3
+CAUT-00325,CLI-0158,Assureur C,Automobile,2025-02-21,348000.0,1,ACS,Producteur 1
+CAUT-00326,CLI-0159,Assureur C,Automobile,2025-12-28,383000.0,1,ACS,Producteur 4
+FHAB-00327,CLI-0159,Assureur F,Habitation,2025-12-20,43000.0,1,ACS,Producteur 4
+ESAN-00328,CLI-0159,Assureur E,Santé,2025-04-12,1940000.0,2,Assureur,Producteur 4
+BAUT-00329,CLI-0160,Assureur B,Automobile,2025-10-16,207000.0,1,ACS,Producteur 2
+CAUT-00330,CLI-0161,Assureur C,Automobile,2025-04-06,286000.0,1,ACS,Producteur 4
+DVIE-00331,CLI-0161,Assureur D,Vie et IFC,2025-10-22,659000.0,1,ACS,Producteur 4
+AAUT-00332,CLI-0162,Assureur A,Automobile,2025-06-17,173000.0,2,ACS,Producteur 3
+AAUT-00333,CLI-0163,Assureur A,Automobile,2025-12-08,191000.0,1,Assureur,Producteur 2
+FAUT-00334,CLI-0164,Assureur F,Automobile,2025-06-17,347000.0,1,ACS,Producteur 3
+AHAB-00335,CLI-0164,Assureur A,Habitation,2025-03-15,86000.0,2,ACS,Producteur 3
+CSAN-00336,CLI-0164,Assureur C,Santé,2025-01-25,1939000.0,1,ACS,Producteur 3
+DAUT-00337,CLI-0165,Assureur D,Automobile,2025-05-02,156000.0,1,ACS,Producteur 3
+BAUT-00338,CLI-0166,Assureur B,Automobile,2025-03-05,353000.0,2,ACS,Producteur 2
+BAUT-00339,CLI-0167,Assureur B,Automobile,2025-09-22,420000.0,1,ACS,Producteur 1
+EHAB-00340,CLI-0167,Assureur E,Habitation,2025-03-21,284000.0,2,ACS,Producteur 1
+CAUT-00341,CLI-0168,Assureur C,Automobile,2025-02-24,429000.0,2,ACS,Producteur 3
+BAUT-00342,CLI-0169,Assureur B,Automobile,2025-12-03,182000.0,1,ACS,Producteur 5
+BVIE-00343,CLI-0169,Assureur B,Vie et IFC,2025-01-07,865000.0,2,ACS,Producteur 5
+DHAB-00344,CLI-0170,Assureur D,Habitation,2025-12-14,39000.0,1,Assureur,Producteur 1
+ASAN-00345,CLI-0170,Assureur A,Santé,2025-05-14,290000.0,1,ACS,Producteur 1
+CVIE-00346,CLI-0170,Assureur C,Vie et IFC,2025-12-20,947000.0,1,ACS,Producteur 1
+EAUT-00347,CLI-0171,Assureur E,Automobile,2025-04-02,671000.0,1,Assureur,Producteur 2
+BHAB-00348,CLI-0171,Assureur B,Habitation,2025-02-12,409000.0,2,Assureur,Producteur 2
+DAUT-00349,CLI-0172,Assureur D,Automobile,2025-01-25,309000.0,2,Assureur,Producteur 2
+DHAB-00350,CLI-0172,Assureur D,Habitation,2025-05-12,69000.0,1,Assureur,Producteur 2
+CAUT-00351,CLI-0173,Assureur C,Automobile,2025-03-22,282000.0,1,Assureur,Producteur 3
+AAUT-00352,CLI-0174,Assureur A,Automobile,2025-06-22,150000.0,1,ACS,Producteur 5
+EHAB-00353,CLI-0175,Assureur E,Habitation,2025-09-09,86000.0,1,ACS,Producteur 5
+BAUT-00354,CLI-0176,Assureur B,Automobile,2025-06-10,201000.0,1,ACS,Producteur 3
+AHAB-00355,CLI-0176,Assureur A,Habitation,2025-02-03,122000.0,1,ACS,Producteur 3
+FAUT-00356,CLI-0177,Assureur F,Automobile,2025-08-26,550000.0,2,Assureur,Producteur 4
+CHAB-00357,CLI-0177,Assureur C,Habitation,2025-05-11,86000.0,1,ACS,Producteur 4
+AAUT-00358,CLI-0178,Assureur A,Automobile,2025-10-10,416000.0,2,Assureur,Producteur 4
+AHAB-00359,CLI-0178,Assureur A,Habitation,2025-08-16,260000.0,1,ACS,Producteur 4
+FAUT-00360,CLI-0179,Assureur F,Automobile,2025-08-01,378000.0,1,ACS,Producteur 1
+FAUT-00361,CLI-0180,Assureur F,Automobile,2025-03-29,429000.0,2,ACS,Producteur 4
+EHAB-00362,CLI-0180,Assureur E,Habitation,2025-06-14,161000.0,1,ACS,Producteur 4
+BAUT-00363,CLI-0181,Assureur B,Automobile,2025-09-29,156000.0,1,ACS,Producteur 2
+ASAN-00364,CLI-0181,Assureur A,Santé,2025-12-18,1594000.0,1,ACS,Producteur 2
+CAUT-00365,CLI-0182,Assureur C,Automobile,2025-02-10,439000.0,2,ACS,Producteur 2
+BHAB-00366,CLI-0182,Assureur B,Habitation,2025-01-13,186000.0,2,ACS,Producteur 2
+FAUT-00367,CLI-0183,Assureur F,Automobile,2025-05-24,127000.0,1,Assureur,Producteur 3
+AAUT-00368,CLI-0184,Assureur A,Automobile,2025-05-10,254000.0,1,Assureur,Producteur 2
+AHAB-00369,CLI-0184,Assureur A,Habitation,2025-09-14,241000.0,1,Assureur,Producteur 2
+BAUT-00370,CLI-0185,Assureur B,Automobile,2025-06-10,130000.0,2,Assureur,Producteur 2
+DHAB-00371,CLI-0185,Assureur D,Habitation,2025-07-09,102000.0,1,Assureur,Producteur 2
+BAUT-00372,CLI-0186,Assureur B,Automobile,2025-07-04,830000.0,1,ACS,Producteur 4
+AHAB-00373,CLI-0186,Assureur A,Habitation,2025-06-08,131000.0,1,Assureur,Producteur 4
+EAUT-00374,CLI-0187,Assureur E,Automobile,2025-04-07,160000.0,1,Assureur,Producteur 3
+DHAB-00375,CLI-0187,Assureur D,Habitation,2025-06-26,132000.0,1,ACS,Producteur 3
+FAUT-00376,CLI-0188,Assureur F,Automobile,2025-05-14,235000.0,1,Assureur,Producteur 5
+CHAB-00377,CLI-0188,Assureur C,Habitation,2025-01-14,88000.0,1,Assureur,Producteur 5
+FAUT-00378,CLI-0189,Assureur F,Automobile,2025-06-01,494000.0,1,Assureur,Producteur 3
+DAUT-00379,CLI-0190,Assureur D,Automobile,2025-11-18,242000.0,1,ACS,Producteur 3
+FHAB-00380,CLI-0190,Assureur F,Habitation,2025-08-18,91000.0,1,ACS,Producteur 3
+BAUT-00381,CLI-0191,Assureur B,Automobile,2025-11-16,141000.0,1,ACS,Producteur 2
+CAUT-00382,CLI-0192,Assureur C,Automobile,2025-03-10,605000.0,1,Assureur,Producteur 3
+EAUT-00383,CLI-0193,Assureur E,Automobile,2025-08-07,240000.0,2,ACS,Producteur 5
+AAUT-00384,CLI-0194,Assureur A,Automobile,2025-02-26,358000.0,1,ACS,Producteur 2
+EAUT-00385,CLI-0195,Assureur E,Automobile,2025-03-16,430000.0,2,Assureur,Producteur 4
+CAUT-00386,CLI-0196,Assureur C,Automobile,2025-06-29,304000.0,1,ACS,Producteur 2
+BHAB-00387,CLI-0196,Assureur B,Habitation,2025-02-17,61000.0,1,ACS,Producteur 2
+CAUT-00388,CLI-0197,Assureur C,Automobile,2025-08-13,232000.0,2,Assureur,Producteur 1
+EAUT-00389,CLI-0198,Assureur E,Automobile,2025-12-07,457000.0,1,ACS,Producteur 1
+AAUT-00390,CLI-0199,Assureur A,Automobile,2025-05-21,284000.0,1,ACS,Producteur 3
+CAUT-00391,CLI-0200,Assureur C,Automobile,2025-03-12,226000.0,1,ACS,Producteur 1
+DSAN-00392,CLI-0200,Assureur D,Santé,2025-09-18,1702000.0,2,Assureur,Producteur 1
+AAUT-00393,CLI-0201,Assureur A,Automobile,2025-11-04,577000.0,1,ACS,Producteur 5
+ASAN-00394,CLI-0201,Assureur A,Santé,2025-09-20,1108000.0,1,ACS,Producteur 5
+BAUT-00395,CLI-0202,Assureur B,Automobile,2025-10-18,162000.0,1,Assureur,Producteur 2
+BAUT-00396,CLI-0203,Assureur B,Automobile,2025-07-21,251000.0,2,Assureur,Producteur 3
+BAUT-00397,CLI-0204,Assureur B,Automobile,2025-10-19,323000.0,1,ACS,Producteur 3
+BSAN-00398,CLI-0204,Assureur B,Santé,2025-10-07,1184000.0,1,Assureur,Producteur 3
+CAUT-00399,CLI-0205,Assureur C,Automobile,2025-07-18,288000.0,1,Assureur,Producteur 4
+CSAN-00400,CLI-0206,Assureur C,Santé,2025-02-18,591000.0,1,Assureur,Producteur 1
+AAUT-00401,CLI-0207,Assureur A,Automobile,2025-04-05,424000.0,2,ACS,Producteur 4
+BAUT-00402,CLI-0208,Assureur B,Automobile,2025-02-07,150000.0,1,Assureur,Producteur 2
+AAUT-00403,CLI-0209,Assureur A,Automobile,2025-05-03,197000.0,1,Assureur,Producteur 3
+DHAB-00404,CLI-0209,Assureur D,Habitation,2025-05-29,39000.0,1,ACS,Producteur 3
+BVIE-00405,CLI-0209,Assureur B,Vie et IFC,2025-04-08,1698000.0,1,Assureur,Producteur 3
+BAUT-00406,CLI-0210,Assureur B,Automobile,2025-01-17,282000.0,2,ACS,Producteur 2
+EAUT-00407,CLI-0211,Assureur E,Automobile,2025-08-15,492000.0,1,Assureur,Producteur 1
+AAUT-00408,CLI-0212,Assureur A,Automobile,2025-05-13,354000.0,1,ACS,Producteur 3
+BAUT-00409,CLI-0213,Assureur B,Automobile,2025-08-02,607000.0,1,ACS,Producteur 4
+AAUT-00410,CLI-0214,Assureur A,Automobile,2025-10-13,195000.0,2,ACS,Producteur 5
+DAUT-00411,CLI-0215,Assureur D,Automobile,2025-10-31,1121000.0,1,ACS,Producteur 2
+FAUT-00412,CLI-0216,Assureur F,Automobile,2025-08-04,173000.0,1,Assureur,Producteur 5
+DSAN-00413,CLI-0216,Assureur D,Santé,2025-11-12,247000.0,2,ACS,Producteur 5
+CAUT-00414,CLI-0217,Assureur C,Automobile,2025-11-24,245000.0,1,Assureur,Producteur 2
+AAUT-00415,CLI-0218,Assureur A,Automobile,2025-09-24,323000.0,1,ACS,Producteur 2
+BAUT-00416,CLI-0219,Assureur B,Automobile,2025-05-16,473000.0,1,Assureur,Producteur 5
+CHAB-00417,CLI-0219,Assureur C,Habitation,2025-04-18,169000.0,1,ACS,Producteur 5
+EAUT-00418,CLI-0220,Assureur E,Automobile,2025-10-02,188000.0,1,ACS,Producteur 1
+EHAB-00419,CLI-0220,Assureur E,Habitation,2025-03-03,73000.0,1,ACS,Producteur 1
+FSAN-00420,CLI-0220,Assureur F,Santé,2025-10-06,515000.0,2,Assureur,Producteur 1
+AHAB-00421,CLI-0221,Assureur A,Habitation,2025-12-28,77000.0,1,ACS,Producteur 3
+DAUT-00422,CLI-0222,Assureur D,Automobile,2025-06-13,234000.0,1,ACS,Producteur 3
+BAUT-00423,CLI-0223,Assureur B,Automobile,2025-04-22,134000.0,1,Assureur,Producteur 3
+EHAB-00424,CLI-0223,Assureur E,Habitation,2025-10-29,168000.0,1,Assureur,Producteur 3
+AAUT-00425,CLI-0224,Assureur A,Automobile,2025-03-16,399000.0,1,ACS,Producteur 5
+EAUT-00426,CLI-0225,Assureur E,Automobile,2025-06-14,584000.0,1,ACS,Producteur 4
+BVIE-00427,CLI-0225,Assureur B,Vie et IFC,2025-03-15,776000.0,1,ACS,Producteur 4
+CAUT-00428,CLI-0226,Assureur C,Automobile,2025-09-22,349000.0,1,Assureur,Producteur 1
+DAUT-00429,CLI-0227,Assureur D,Automobile,2025-08-10,311000.0,1,Assureur,Producteur 2
+AAUT-00430,CLI-0228,Assureur A,Automobile,2025-03-06,301000.0,1,ACS,Producteur 4
+EAUT-00431,CLI-0229,Assureur E,Automobile,2025-01-29,246000.0,1,ACS,Producteur 3
+BAUT-00432,CLI-0230,Assureur B,Automobile,2025-06-15,350000.0,2,ACS,Producteur 1
+BAUT-00433,CLI-0231,Assureur B,Automobile,2025-09-22,260000.0,1,Assureur,Producteur 5
+AHAB-00434,CLI-0231,Assureur A,Habitation,2025-02-14,87000.0,1,Assureur,Producteur 5
+FAUT-00435,CLI-0232,Assureur F,Automobile,2025-08-24,279000.0,1,ACS,Producteur 1
+BAUT-00436,CLI-0233,Assureur B,Automobile,2025-10-25,541000.0,2,Assureur,Producteur 4
+FHAB-00437,CLI-0233,Assureur F,Habitation,2025-06-08,100000.0,1,ACS,Producteur 4
+DAUT-00438,CLI-0234,Assureur D,Automobile,2025-08-02,350000.0,1,ACS,Producteur 3
+BAUT-00439,CLI-0235,Assureur B,Automobile,2025-07-27,433000.0,1,Assureur,Producteur 1
+BHAB-00440,CLI-0235,Assureur B,Habitation,2025-03-04,159000.0,1,ACS,Producteur 1
+FSAN-00441,CLI-0235,Assureur F,Santé,2025-05-04,1582000.0,1,ACS,Producteur 1
+AAUT-00442,CLI-0236,Assureur A,Automobile,2025-10-29,307000.0,2,ACS,Producteur 4
+FAUT-00443,CLI-0237,Assureur F,Automobile,2025-08-18,86000.0,1,Assureur,Producteur 1
+AAUT-00444,CLI-0238,Assureur A,Automobile,2025-09-19,764000.0,1,ACS,Producteur 2
+BVIE-00445,CLI-0238,Assureur B,Vie et IFC,2025-12-09,529000.0,1,Assureur,Producteur 2
+AAUT-00446,CLI-0239,Assureur A,Automobile,2025-07-28,260000.0,1,ACS,Producteur 4
+FAUT-00447,CLI-0240,Assureur F,Automobile,2025-11-06,306000.0,2,ACS,Producteur 3
+DHAB-00448,CLI-0240,Assureur D,Habitation,2025-11-07,112000.0,1,Assureur,Producteur 3
+EAUT-00449,CLI-0241,Assureur E,Automobile,2025-05-18,325000.0,1,ACS,Producteur 3
+EAUT-00450,CLI-0242,Assureur E,Automobile,2025-06-17,328000.0,1,Assureur,Producteur 5
+AAUT-00452,CLI-0243,Assureur A,Automobile,2025-02-13,275000.0,2,ACS,Producteur 5
+CAUT-00453,CLI-0244,Assureur C,Automobile,2025-08-03,281000.0,1,Assureur,Producteur 3
+CHAB-00454,CLI-0244,Assureur C,Habitation,2025-03-04,216000.0,1,ACS,Producteur 3
+EAUT-00455,CLI-0245,Assureur E,Automobile,2025-10-19,75000.0,1,ACS,Producteur 2
+CVIE-00456,CLI-0245,Assureur C,Vie et IFC,2025-05-16,1414000.0,2,Assureur,Producteur 2
+AAUT-00457,CLI-0246,Assureur A,Automobile,2025-06-29,540000.0,1,ACS,Producteur 4
+BVIE-00458,CLI-0246,Assureur B,Vie et IFC,2025-03-20,554000.0,2,ACS,Producteur 4
+BAUT-00459,CLI-0247,Assureur B,Automobile,2025-01-22,219000.0,2,ACS,Producteur 5
+CAUT-00460,CLI-0248,Assureur C,Automobile,2025-04-12,114000.0,1,Assureur,Producteur 4
+AAUT-00461,CLI-0249,Assureur A,Automobile,2025-09-08,365000.0,1,Assureur,Producteur 3
+FHAB-00462,CLI-0249,Assureur F,Habitation,2025-05-05,125000.0,2,Assureur,Producteur 3
+BVIE-00463,CLI-0249,Assureur B,Vie et IFC,2025-08-31,1070000.0,1,Assureur,Producteur 3
+EAUT-00464,CLI-0250,Assureur E,Automobile,2025-01-29,248000.0,2,Assureur,Producteur 3
+BSAN-00465,CLI-0251,Assureur B,Santé,2025-03-04,245000.0,1,ACS,Producteur 1
+EAUT-00466,CLI-0252,Assureur E,Automobile,2025-10-15,535000.0,2,Assureur,Producteur 4
+ASAN-00467,CLI-0252,Assureur A,Santé,2025-08-06,921000.0,1,ACS,Producteur 4
+EAUT-00468,CLI-0253,Assureur E,Automobile,2025-05-08,253000.0,1,ACS,Producteur 3
+BSAN-00469,CLI-0253,Assureur B,Santé,2025-12-09,460000.0,2,ACS,Producteur 3
+DAUT-00470,CLI-0254,Assureur D,Automobile,2025-06-10,115000.0,2,Assureur,Producteur 3
+CAUT-00471,CLI-0255,Assureur C,Automobile,2025-03-02,251000.0,1,Assureur,Producteur 4
+AAUT-00472,CLI-0256,Assureur A,Automobile,2025-01-13,234000.0,1,ACS,Producteur 3
+EHAB-00473,CLI-0256,Assureur E,Habitation,2025-01-29,82000.0,1,Assureur,Producteur 3
+BAUT-00474,CLI-0257,Assureur B,Automobile,2025-04-20,176000.0,1,ACS,Producteur 3
+BAUT-00475,CLI-0258,Assureur B,Automobile,2025-07-15,179000.0,1,Assureur,Producteur 2
+FAUT-00476,CLI-0259,Assureur F,Automobile,2025-03-12,304000.0,1,Assureur,Producteur 4
+AAUT-00477,CLI-0260,Assureur A,Automobile,2025-09-11,434000.0,2,Assureur,Producteur 5
+EAUT-00478,CLI-0261,Assureur E,Automobile,2025-06-05,466000.0,2,Assureur,Producteur 3
+EHAB-00479,CLI-0261,Assureur E,Habitation,2025-01-30,62000.0,2,ACS,Producteur 3
+EAUT-00480,CLI-0262,Assureur E,Automobile,2025-02-16,91000.0,1,Assureur,Producteur 5
+BHAB-00481,CLI-0262,Assureur B,Habitation,2025-11-17,130000.0,1,ACS,Producteur 5
+AVIE-00482,CLI-0262,Assureur A,Vie et IFC,2025-08-10,550000.0,1,Assureur,Producteur 5
+CAUT-00483,CLI-0263,Assureur C,Automobile,2025-10-04,244000.0,1,ACS,Producteur 3
+CAUT-00484,CLI-0264,Assureur C,Automobile,2025-03-07,282000.0,2,ACS,Producteur 5
+BAUT-00485,CLI-0265,Assureur B,Automobile,2025-10-05,395000.0,1,Assureur,Producteur 5
+AAUT-00486,CLI-0266,Assureur A,Automobile,2025-11-13,218000.0,2,ACS,Producteur 5
+CAUT-00487,CLI-0267,Assureur C,Automobile,2025-05-05,334000.0,2,ACS,Producteur 4
+BHAB-00488,CLI-0267,Assureur B,Habitation,2025-03-06,320000.0,1,ACS,Producteur 4
+EHAB-00489,CLI-0268,Assureur E,Habitation,2025-07-27,88000.0,1,Assureur,Producteur 3
+ASAN-00490,CLI-0268,Assureur A,Santé,2025-02-09,1147000.0,1,Assureur,Producteur 3
+AVIE-00491,CLI-0268,Assureur A,Vie et IFC,2025-02-24,1415000.0,1,Assureur,Producteur 3
+BVIE-00492,CLI-0269,Assureur B,Vie et IFC,2025-09-16,1235000.0,1,ACS,Producteur 5
+CVIE-00493,CLI-0270,Assureur C,Vie et IFC,2025-04-08,1181000.0,1,ACS,Producteur 2
+AAUT-00494,CLI-0271,Assureur A,Automobile,2025-09-23,255000.0,1,ACS,Producteur 4
+BAUT-00495,CLI-0272,Assureur B,Automobile,2025-09-09,419000.0,1,ACS,Producteur 1
+DHAB-00496,CLI-0272,Assureur D,Habitation,2025-09-27,72000.0,1,Assureur,Producteur 1
+DAUT-00497,CLI-0273,Assureur D,Automobile,2025-05-20,198000.0,1,ACS,Producteur 1
+BVIE-00498,CLI-0273,Assureur B,Vie et IFC,2025-10-18,231000.0,1,ACS,Producteur 1
+BAUT-00499,CLI-0274,Assureur B,Automobile,2025-02-06,472000.0,2,ACS,Producteur 1
+DSAN-00500,CLI-0274,Assureur D,Santé,2025-06-27,335000.0,1,Assureur,Producteur 1
+BAUT-00501,CLI-0275,Assureur B,Automobile,2025-07-26,327000.0,1,ACS,Producteur 5
+AVIE-00502,CLI-0275,Assureur A,Vie et IFC,2025-01-05,640000.0,1,Assureur,Producteur 5
+AAUT-00503,CLI-0276,Assureur A,Automobile,2025-07-28,467000.0,1,ACS,Producteur 2
+DSAN-00504,CLI-0276,Assureur D,Santé,2025-10-31,464000.0,1,ACS,Producteur 2
+CAUT-00505,CLI-0277,Assureur C,Automobile,2025-11-19,323000.0,2,ACS,Producteur 1
+FAUT-00506,CLI-0278,Assureur F,Automobile,2025-12-04,539000.0,1,ACS,Producteur 2
+CSAN-00507,CLI-0279,Assureur C,Santé,2025-10-16,599000.0,1,ACS,Producteur 3
+AHAB-00508,CLI-0280,Assureur A,Habitation,2025-03-14,61000.0,2,ACS,Producteur 2
+BAUT-00509,CLI-0281,Assureur B,Automobile,2025-07-05,956000.0,1,Assureur,Producteur 2
+FAUT-00510,CLI-0282,Assureur F,Automobile,2025-06-28,360000.0,1,ACS,Producteur 4
+AAUT-00512,CLI-0283,Assureur A,Automobile,2025-07-24,234000.0,2,Assureur,Producteur 5
+FVIE-00513,CLI-0283,Assureur F,Vie et IFC,2025-11-11,549000.0,1,Assureur,Producteur 5
+AAUT-00514,CLI-0284,Assureur A,Automobile,2025-02-08,620000.0,2,Assureur,Producteur 1
+CHAB-00515,CLI-0284,Assureur C,Habitation,2025-05-25,264000.0,2,ACS,Producteur 1
+CAUT-00516,CLI-0285,Assureur C,Automobile,2025-10-12,250000.0,1,Assureur,Producteur 4
+BAUT-00517,CLI-0286,Assureur B,Automobile,2025-11-24,912000.0,1,Assureur,Producteur 1
+AAUT-00518,CLI-0287,Assureur A,Automobile,2025-09-16,150000.0,1,ACS,Producteur 1
+AHAB-00519,CLI-0287,Assureur A,Habitation,2025-04-13,72000.0,2,ACS,Producteur 1
+FAUT-00520,CLI-0288,Assureur F,Automobile,2025-04-21,365000.0,1,Assureur,Producteur 2
+CHAB-00521,CLI-0288,Assureur C,Habitation,2025-05-10,61000.0,1,ACS,Producteur 2
+CHAB-00522,CLI-0289,Assureur C,Habitation,2025-10-14,98000.0,1,ACS,Producteur 3
+DAUT-00523,CLI-0290,Assureur D,Automobile,2025-10-15,205000.0,1,Assureur,Producteur 5
+BAUT-00524,CLI-0291,Assureur B,Automobile,2025-11-25,266000.0,1,Assureur,Producteur 4
+DHAB-00525,CLI-0291,Assureur D,Habitation,2025-06-01,80000.0,2,ACS,Producteur 4
+AAUT-00526,CLI-0292,Assureur A,Automobile,2025-02-24,162000.0,1,ACS,Producteur 5
+BHAB-00527,CLI-0292,Assureur B,Habitation,2025-12-14,59000.0,2,Assureur,Producteur 5
+AAUT-00528,CLI-0293,Assureur A,Automobile,2025-10-24,149000.0,1,Assureur,Producteur 3
+EAUT-00529,CLI-0294,Assureur E,Automobile,2025-01-13,580000.0,1,Assureur,Producteur 1
+CHAB-00530,CLI-0294,Assureur C,Habitation,2025-12-20,95000.0,1,ACS,Producteur 1
+EAUT-00531,CLI-0295,Assureur E,Automobile,2025-10-10,162000.0,2,Assureur,Producteur 1
+DAUT-00532,CLI-0296,Assureur D,Automobile,2025-07-22,337000.0,1,Assureur,Producteur 4
+BAUT-00533,CLI-0297,Assureur B,Automobile,2025-09-30,326000.0,2,Assureur,Producteur 2
+CAUT-00534,CLI-0298,Assureur C,Automobile,2025-08-26,241000.0,1,ACS,Producteur 1
+AAUT-00535,CLI-0299,Assureur A,Automobile,2025-01-10,269000.0,1,ACS,Producteur 2
+BSAN-00536,CLI-0299,Assureur B,Santé,2025-03-15,809000.0,1,ACS,Producteur 2
+DAUT-00537,CLI-0300,Assureur D,Automobile,2025-02-02,1071000.0,2,ACS,Producteur 1
