@@ -2,7 +2,7 @@
 
 Produit automatiquement, chaque mois, à partir des mêmes rapprochements que l'application.
 Usage : python rapport_mensuel.py 2026-11
-Conçu et réalisé par Marcel Ané. Données fictives.
+Conçu et réalisé par Anée Marcel. Données fictives.
 """
 import io
 import sys
@@ -326,7 +326,7 @@ def html(R, logo_b64=""):
 <b>08</b>Sinistralité<br><b>09</b>Renouvellements à préparer</div></div>
 <div class="bas">Document produit automatiquement par l'outil de pilotage, à partir des exports du logiciel de gestion, des relevés bancaires,
 des avis et fichiers de commissions des assureurs. Les mêmes chiffres, et le détail de chaque ligne, sont consultables dans l'outil en ligne
-avec la période « Janvier à {R["titre_mois"]} ».<br>Données fictives de démonstration. Conçu et réalisé par <b>Marcel Ané</b>, actuaire et data scientist.</div></section>''']
+avec la période « Janvier à {R["titre_mois"]} ».<br>Données fictives de démonstration. Conçu et réalisé par <b>Anée Marcel</b>, actuaire et data scientist.</div></section>''']
 
     # --- 01 Synthèse
     corps = f'''{bloc(f"Le mois de {nm}")}<div class="kpis k4">
@@ -504,7 +504,7 @@ if __name__ == "__main__":
             pg.goto(f_html.resolve().as_uri()); pg.wait_for_timeout(500)
             pied = (f'<div style="width:100%;font-family:Inter,sans-serif;font-size:7px;color:#536174;padding:0 14mm;display:flex;justify-content:space-between;">'
                     f'<span>ACS · Rapport mensuel de pilotage · {R["titre_mois"]} · Données fictives de démonstration</span>'
-                    f'<span>Conçu par Marcel Ané · page <span class="pageNumber"></span> sur <span class="totalPages"></span></span></div>')
+                    f'<span>Conçu par Anée Marcel · page <span class="pageNumber"></span> sur <span class="totalPages"></span></span></div>')
             pg.pdf(path=str(sortie / f"rapport_mensuel_{mois}.pdf"), format="A4", print_background=True, prefer_css_page_size=True,
                    display_header_footer=True, header_template="<span></span>", footer_template=pied)
             b.close()

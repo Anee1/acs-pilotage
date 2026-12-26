@@ -1,6 +1,6 @@
 # ACS – Pilotage et contrôle des commissions (démonstration de la version 1)
 
-Application Streamlit conçue et réalisée par **Marcel Ané**, actuaire et data scientist.
+Application Streamlit conçue et réalisée par **Anée Marcel**, actuaire et data scientist.
 Toutes les données du dossier `data/` sont **fictives** : 300 clients, 6 assureurs (A à F), janvier 2025 à décembre 2026.
 
 ## Pages

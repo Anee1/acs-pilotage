@@ -1,6 +1,6 @@
 """ACS : pilotage et contrôle des commissions. Démonstration de la version 1.
 
-Conçue et réalisée par Marcel Ané, actuaire et data scientist.
+Conçue et réalisée par Anée Marcel, actuaire et data scientist.
 Toutes les données sont fictives.
 """
 from pathlib import Path
@@ -62,7 +62,7 @@ def bandeau(titre, texte):
 
 
 def pied():
-    st.markdown('<p class="acs-pied">Conçu et réalisé par <b>Marcel Ané</b>, actuaire et data scientist. '
+    st.markdown('<p class="acs-pied">Conçu et réalisé par <b>Anée Marcel</b>, actuaire et data scientist. '
                 'Données fictives générées pour la démonstration : 300 clients, 6 assureurs (A à F), janvier 2025 à décembre 2026.</p>',
                 unsafe_allow_html=True)
 
